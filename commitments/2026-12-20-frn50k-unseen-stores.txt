@@ -1,0 +1,5 @@
+benchmark: FreshRetailNet-50K
+evaluation: unseen-stores
+committed: 2026-12-20
+sha256  fba7e90892b11e5d1037379422702004b77661dedfacd1669ad2412f3a2e2291  pre-registration
+sha256  3b5c822426b7e72513336587bc9a7f4269fed745b6205c267fe9458b45e9eabf  settings

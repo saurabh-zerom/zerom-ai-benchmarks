@@ -1,0 +1,5 @@
+benchmark: FreshRetailNet-50K
+evaluation: pipeline-seeds
+committed: 2026-12-20
+sha256  fc61a57044f0a2d85076173fd130e49ab24da69a54bb63659fe4067df8a96fda  pre-registration
+sha256  8866c96ffc0f035b67d3e3cf5540cf0a9e9b745f2bdedbde63ce96330aca9dd5  settings

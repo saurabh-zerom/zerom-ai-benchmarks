@@ -1,0 +1,5 @@
+benchmark: FreshRetailNet-50K
+evaluation: little-data
+committed: 2026-12-20
+sha256  f73e049121b5d470c23792c4d15463f1da1546fd39bd2f786f4edb7e689e5253  pre-registration
+sha256  8347e8e4057f12430a21b8a491851e08abd2e67c656b44e96dd53a52cd50ee57  settings

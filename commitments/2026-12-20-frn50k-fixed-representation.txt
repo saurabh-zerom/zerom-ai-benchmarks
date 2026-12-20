@@ -1,0 +1,5 @@
+benchmark: FreshRetailNet-50K
+evaluation: fixed-representation
+committed: 2026-12-20
+sha256  73de0ef94799ed83dea11eb0982c093dab6ce8fb644c385d0a5a402b7325adcf  pre-registration
+sha256  58815f89d206a9ad3bdf571a74f2bd7d5eb600760e302ea60e630b6d06f627a5  settings
