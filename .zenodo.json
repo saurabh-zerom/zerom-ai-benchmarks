@@ -1,0 +1,11 @@
+{
+  "title": "zerOm AI benchmarks: public evidence for axon's benchmark results",
+  "description": "Protocols, scored files and scoring code for the public benchmark results of axon, Causal AI by zerOm AI. It lets anyone check the published numbers. It does not contain axon's models or code.",
+  "upload_type": "dataset",
+  "creators": [
+    {"name": "Verma, Saurabh", "affiliation": "zerOm AI"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["time series forecasting", "benchmark", "retail", "causal AI"]
+}
