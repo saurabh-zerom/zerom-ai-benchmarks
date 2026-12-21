@@ -85,6 +85,10 @@ Its skill score on the Retail domain is 49.36%. Counting every entry in the benc
 
 To check the scores, load these files with the benchmark's library and call `fev.leaderboard` with Seasonal Naive as the baseline.
 
+## Citing
+
+This result, as recorded on 21 December 2026, is archived at Zenodo: [10.5281/zenodo.25468470](https://doi.org/10.5281/zenodo.25468470).
+
 ## Commitment
 
 These results were scored before this repository existed. The plan for each was written and committed in our private repository before its run. The full plans describe the method, so they are not published. Their fingerprints are below; the plans can be shown under a confidentiality agreement and checked against them.
