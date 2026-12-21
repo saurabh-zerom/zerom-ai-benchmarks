@@ -110,14 +110,19 @@ python all_entries.py path/to/fev --shown    # only displayed entries: the offic
 |---|---|
 | `axon-retail-pro.csv` | The results file as merged into the benchmark's repository, unchanged |
 | `axon-retail-lite.csv` | The same for the second entry |
-| `report/axon-retail-pro-fev-bench-2026-12-21.pdf` | A two-page report, as archived in release v1.0.0 on 21 December 2026 |
+| `report/axon-retail-pro-fev-bench-2026-12-21.pdf` | A two-page report, revision 2 (release v1.1.0). The first version is in release v1.0.0 |
 | `all_entries.py` | Reproduces the all-entries view, and the leaderboard's own view, from the benchmark's published files |
 
 To check the scores, load these files with the benchmark's library and call `fev.leaderboard` with Seasonal Naive as the baseline.
 
 ## Citing
 
-This result, as recorded on 21 December 2026, is archived at Zenodo: [10.5281/zenodo.25468470](https://doi.org/10.5281/zenodo.25468470).
+This result, as recorded on 21 December 2026, is archived at Zenodo. The link for all versions is [10.5281/zenodo.25468469](https://doi.org/10.5281/zenodo.25468469); it always opens the latest release.
+
+| Release | What it holds | DOI |
+|---|---|---|
+| v1.0.0 | The result page, results files and report as first published | [10.5281/zenodo.25468470](https://doi.org/10.5281/zenodo.25468470) |
+| v1.1.0 | Adds the all-entries view and its script; the report revised | listed on the all-versions page |
 
 ## Commitment
 
