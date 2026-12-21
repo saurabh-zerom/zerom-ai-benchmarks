@@ -81,6 +81,7 @@ Its skill score on the Retail domain is 49.36%. Counting every entry in the benc
 |---|---|
 | `axon-retail-pro.csv` | The results file as merged into the benchmark's repository, unchanged |
 | `axon-retail-lite.csv` | The same for the second entry |
+| `report/axon-retail-pro-fev-bench-2026-12-21.pdf` | This page as a two-page report |
 
 To check the scores, load these files with the benchmark's library and call `fev.leaderboard` with Seasonal Naive as the baseline.
 

@@ -12,9 +12,10 @@ For each scored evaluation, two files:
 ## How it works
 
 1. We compute the SHA-256 fingerprint of each file.
-2. We add one line per file to a commitment record in this folder and push it. The time GitHub records for that push is the date of the commitment.
-3. We run the evaluation, once.
-4. We publish the pre-registration with the result. The settings file stays private where it would describe the method; its fingerprint still shows that it did not change.
+2. We add one line per file to a commitment record in this folder and push it.
+3. Right after the push, we ask the Internet Archive to capture the record. The capture's time is the date of the commitment. It is set by the archive, not by us.
+4. We run the evaluation, once.
+5. We publish the pre-registration with the result. The settings file stays private where it would describe the method; its fingerprint still shows that it did not change.
 
 ## The record
 
@@ -36,7 +37,18 @@ Download the published pre-registration and run:
 shasum -a 256 <file>
 ```
 
-The output must equal the line in the record. Then open the record's history on GitHub and confirm that it was pushed before the result was published.
+The output must equal the line in the record. Then open the record's capture at the Internet Archive, listed below, and confirm that its time is before the result was published.
+
+## Captures
+
+| Record | Captured (UTC) | Capture |
+|---|---|---|
+| `2026-12-20-frn50k-pipeline-seeds.txt` | 2026-12-20 12:25 | [archive](https://web.archive.org/web/20261220122504/https://raw.githubusercontent.com/saurabh-zerom/zerom-ai-benchmarks/c89f5b7ac03fa9f6602a4e8c09f0495b75ae7338/commitments/2026-12-20-frn50k-pipeline-seeds.txt) |
+| `2026-12-20-frn50k-unseen-stores.txt` | 2026-12-20 12:25 | [archive](https://web.archive.org/web/20261220122547/https://raw.githubusercontent.com/saurabh-zerom/zerom-ai-benchmarks/c89f5b7ac03fa9f6602a4e8c09f0495b75ae7338/commitments/2026-12-20-frn50k-unseen-stores.txt) |
+| `2026-12-20-frn50k-little-data.txt` | 2026-12-20 12:26 | [archive](https://web.archive.org/web/20261220122632/https://raw.githubusercontent.com/saurabh-zerom/zerom-ai-benchmarks/c89f5b7ac03fa9f6602a4e8c09f0495b75ae7338/commitments/2026-12-20-frn50k-little-data.txt) |
+| `2026-12-20-frn50k-fixed-representation.txt` | 2026-12-20 12:26 | [archive](https://web.archive.org/web/20261220122652/https://raw.githubusercontent.com/saurabh-zerom/zerom-ai-benchmarks/c89f5b7ac03fa9f6602a4e8c09f0495b75ae7338/commitments/2026-12-20-frn50k-fixed-representation.txt) |
+
+The commit that added these four records was captured at 12:22 UTC the same day: [archive](https://web.archive.org/web/20261220122242/https://github.com/saurabh-zerom/zerom-ai-benchmarks/commit/c89f5b7ac03fa9f6602a4e8c09f0495b75ae7338).
 
 ## What a commitment does not show
 
