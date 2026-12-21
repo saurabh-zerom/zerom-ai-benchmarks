@@ -1,0 +1,5 @@
+benchmark: FreshRetailNet-50K
+evaluation: unseen-stores-paper-hours
+committed: 2026-12-21
+sha256  31345c503ece425a5805bc838e368430696303662d4ffe507248544a88e88e64  pre-registration
+sha256  88cc693fe8b95853d31a107cfaa62d94e846ea01f35b9f6c510700ae9f4fd1d0  settings
