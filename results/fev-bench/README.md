@@ -21,16 +21,16 @@ All model types and non-commercial models switched on. Ordered by win rate, as t
 
 | # | Model | Win rate (%) | Skill score (%) | Type |
 |---:|---|---:|---:|---|
-| 1 | **axon-retail-pro** | 96.3 | 49.6 | Closed API, zero-shot |
-| 2 | Chronos-3 (Base) | 95.9 | 49.5 | Pretrained, zero-shot |
-| 3 | Chronos-3 (Large) | 94.3 | 49.1 | Pretrained, zero-shot |
-| 4 | ChakraTS | 84.6 | 45.8 | Closed API, zero-shot |
-| 5 | D-wabi | 84.0 | 46.9 | System |
-| 6 | TSFM-1-224M | 82.8 | 47.6 | Pretrained, zero-shot |
-| 7 | TimeH2O-v1 | 81.1 | 46.8 | Pretrained, zero-shot |
-| 8 | Zitra-Titan-3.5 | 80.1 | 46.3 | System, zero-shot |
-| 9 | pdm-nano#PDM-Nano | 79.7 | 46.8 | Closed API, zero-shot |
-| 10 | ci-proto | 79.2 | 46.6 | Pretrained, zero-shot |
+| 1 | **axon-retail-pro** | 96.3 | 49.64 | Closed API, zero-shot |
+| 2 | Chronos-3 (Base) | 95.9 | 49.49 | Pretrained, zero-shot |
+| 3 | Chronos-3 (Large) | 94.3 | 49.11 | Pretrained, zero-shot |
+| 4 | ChakraTS | 84.6 | 45.83 | Closed API, zero-shot |
+| 5 | D-wabi | 84.0 | 46.93 | System |
+| 6 | TSFM-1-224M | 82.8 | 47.64 | Pretrained, zero-shot |
+| 7 | TimeH2O-v1 | 81.1 | 46.76 | Pretrained, zero-shot |
+| 8 | Zitra-Titan-3.5 | 80.1 | 46.25 | System, zero-shot |
+| 9 | pdm-nano#PDM-Nano | 79.7 | 46.75 | Closed API, zero-shot |
+| 10 | ci-proto | 79.2 | 46.57 | Pretrained, zero-shot |
 
 This is a record of one day. The position changes as models are added; the live leaderboard is the reference.
 
@@ -40,9 +40,9 @@ This is a record of one day. The position changes as models are added; the live 
 2. Under "Model types", switch on "Closed API".
 3. Set "Subset" to "By domain" and "Domain" to "Retail".
 
-## Who scored it
+## How it was evaluated
 
-The benchmark's maintainers. We produced the results file with the benchmark's own evaluation script. The maintainers reviewed the submission, asked questions in the open, and merged it. Their record:
+We ran the benchmark's own evaluation script against the system and submitted the results file. The benchmark's maintainers reviewed the submission, asked questions in the open, and merged it. Their leaderboard computes the rankings from that file. Their record:
 
 - Pull request and review: https://github.com/autogluon/fev/pull/257
 - Merged as commit `c5d9e415c0d2c3dc0d5caad08208c476489bf6c6`
@@ -69,11 +69,40 @@ The system supports daily, weekly and monthly series with one target. The rule l
 | Zero-shot | Nothing fitted per task. |
 | Non-commercial | Available for evaluation on request; other use by agreement. |
 
-## A second entry, not shown on the leaderboard
+## All entries, including those the leaderboard does not display
 
-`axon-retail-lite` is a lighter system that is fitted to each window's own history before the forecast. It is not zero-shot. The benchmark shows one entry per family, so this one is in the benchmark's repository but hidden on the leaderboard.
+Retail tasks, as of 21 December 2026. The five highest-ranked by win rate, out of all 72 entries in [the benchmark's repository](https://github.com/autogluon/fev/tree/main/benchmarks/fev_bench/results). The official leaderboard displays 51 of them, and this view also counts the other 21.
 
-Its skill score on the Retail domain is 49.36%. Counting every entry in the benchmark's repository, hidden ones included, that is third by skill score on Retail, above Chronos-3 (Large) at 49.11% (computed with `fev.leaderboard` from the repository's results on 21 December 2026).
+| # | Model | Organization | Type | Displayed on the leaderboard | Win rate (%) | Skill score (%) |
+|---:|---|---|---|---|---:|---:|
+| 1 | **axon-retail-pro** | zerOm AI | Zero-shot | yes | 96.13 | 49.64 |
+| 2 | **axon-retail-lite** | zerOm AI | Fitted per task | no | 95.70 | 49.36 |
+| 3 | Chronos-3 (Base) | Amazon | Zero-shot | yes | 95.56 | 49.49 |
+| 4 | Chronos-3 (Large) | Amazon | Zero-shot | yes | 93.24 | 49.11 |
+| 5 | Chronos-3 (Small) | Amazon | Zero-shot | no | 91.41 | 48.62 |
+
+### Understanding the two leaderboard views
+
+**The official leaderboard** displays one entry per model family. Smaller variants and additional submissions from the same team remain in the benchmark repository but are not shown in the official view.
+
+**Our view** includes every model entry in the repository, including axon-retail-lite and smaller variants of other models.
+
+**This difference affects win rate, but not skill score.** Skill score is measured against a fixed baseline and therefore remains unchanged. Win rate is calculated relative to all other models, so including additional entries changes it slightly. As a result, axon-retail-pro has a win rate of 96.3% on the official leaderboard and 96.13% in our repository-wide view.
+
+**No evaluations are rerun.** We apply the benchmark's own ranking function to the published results files in its repository. The entire process can be independently reproduced:
+
+```
+git clone https://github.com/autogluon/fev
+pip install fev pyyaml pandas
+python all_entries.py path/to/fev            # every entry: the table above
+python all_entries.py path/to/fev --shown    # only displayed entries: the official leaderboard's Retail view
+```
+
+[`all_entries.py`](all_entries.py) is in this folder. Which entries are displayed is set in the benchmark's [`models.yaml`](https://github.com/autogluon/fev/blob/main/benchmarks/fev_bench/models.yaml). The ranking function is [`fev.leaderboard`](https://github.com/autogluon/fev/blob/main/src/fev/analysis.py).
+
+## The second entry
+
+`axon-retail-lite` is a lighter system that is fitted to each window's own history before the forecast. It is not zero-shot. The benchmark shows one entry per family, so this one is in the benchmark's repository but not displayed on the leaderboard. Its skill score on the Retail domain is 49.36%.
 
 ## Files
 
@@ -81,7 +110,8 @@ Its skill score on the Retail domain is 49.36%. Counting every entry in the benc
 |---|---|
 | `axon-retail-pro.csv` | The results file as merged into the benchmark's repository, unchanged |
 | `axon-retail-lite.csv` | The same for the second entry |
-| `report/axon-retail-pro-fev-bench-2026-12-21.pdf` | This page as a two-page report |
+| `report/axon-retail-pro-fev-bench-2026-12-21.pdf` | A two-page report, as archived in release v1.0.0 on 21 December 2026 |
+| `all_entries.py` | Reproduces the all-entries view, and the leaderboard's own view, from the benchmark's published files |
 
 To check the scores, load these files with the benchmark's library and call `fev.leaderboard` with Seasonal Naive as the baseline.
 
