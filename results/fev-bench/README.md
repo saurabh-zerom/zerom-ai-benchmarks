@@ -122,7 +122,7 @@ This result, as recorded on 21 December 2026, is archived at Zenodo. The link fo
 | Release | What it holds | DOI |
 |---|---|---|
 | v1.0.0 | The result page, results files and report as first published | [10.5281/zenodo.25468470](https://doi.org/10.5281/zenodo.25468470) |
-| v1.1.0 | Adds the all-entries view and its script; the report revised | listed on the all-versions page |
+| v1.1.0 | Adds the all-entries view and its script; the report revised | [10.5281/zenodo.25485672](https://doi.org/10.5281/zenodo.25485672) |
 
 ## Commitment
 
