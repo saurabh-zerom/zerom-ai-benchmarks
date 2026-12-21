@@ -48,7 +48,7 @@ The output must equal the line in the record. Then open the record's capture at 
 | `2026-12-20-frn50k-little-data.txt` | 2026-12-20 12:26 | [archive](https://web.archive.org/web/20261220122632/https://raw.githubusercontent.com/saurabh-zerom/zerom-ai-benchmarks/c89f5b7ac03fa9f6602a4e8c09f0495b75ae7338/commitments/2026-12-20-frn50k-little-data.txt) |
 | `2026-12-20-frn50k-fixed-representation.txt` | 2026-12-20 12:26 | [archive](https://web.archive.org/web/20261220122652/https://raw.githubusercontent.com/saurabh-zerom/zerom-ai-benchmarks/c89f5b7ac03fa9f6602a4e8c09f0495b75ae7338/commitments/2026-12-20-frn50k-fixed-representation.txt) |
 
-The commit that added these four records was captured at 12:22 UTC the same day: [archive](https://web.archive.org/web/20261220122242/https://github.com/saurabh-zerom/zerom-ai-benchmarks/commit/c89f5b7ac03fa9f6602a4e8c09f0495b75ae7338).
+Each capture is of the record's own file, at the commit that added it.
 
 ## What a commitment does not show
 
