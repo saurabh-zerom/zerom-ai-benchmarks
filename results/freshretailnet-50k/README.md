@@ -30,7 +30,7 @@ The paper's stage 1, its protocol, three seeds.
 | axon demand recovery, alternative calibration | 22.72% | +4.3% | **-0.034** |
 | The paper's best method (TimesNet), as published | 27.62% | +1.43% | +0.07 |
 
-- axon recovers hidden demand 5.9 points more accurately than the best method the paper published, with a third of its bias.
+- axon recovers hidden demand 5.9 points more accurately than the best method the paper published, which is 21% less error, with a third of its bias.
 - Both calibrations are more accurate than the paper's best method, by 5.9 and 4.9 points, and they serve complementary goals: the primary calibration leads on accuracy and bias (21.72%, +0.5%), while the alternative leads on demand-supply decoupling (-0.034 against -0.140, where 0 is ideal).
 - What recovery is checked on: in-stock hours hidden on purpose by the paper's generator. It is never checked on real stock-outs, where the truth is not seen.
 
@@ -68,7 +68,7 @@ Does recovered demand help a forecaster that cannot see stock-outs? Official wee
 | The paper's DLinear, three seeds | 31.54% | 30.93% | 0.6 points |
 | For contrast: a LightGBM baseline that already reads stock-out hours | 27.58% | 27.65% | no further gain |
 
-- Demand recovered by axon improved all three forecasters that cannot see stock-outs. A baseline that already reads stock-out hours gained nothing further.
+- Demand recovered by axon improved all three forecasters that cannot see stock-outs, cutting their error by 2% to 7%. A baseline that already reads stock-out hours gained nothing further.
 - Compared against TimesNet's recovered demand as the input, axon's named input matches it on Chronos-2 (29.95% each), overlaps within seed variance on TFT (28.88 to 30.36% against 28.80 to 29.46%, with both giving a lift of 2.3 to 2.7 points over raw sales), and trails slightly on DLinear (30.93% against 30.57%).
 - **An observation, not a verdict fixed in advance.** With axon's other recovery output as the input, DLinear reads 30.09% and Chronos-2 29.47%, both better than with TimesNet's (30.57% and 29.95%). For TFT that input has one fit, at 30.99%.
 
@@ -123,6 +123,6 @@ Each release of this repository is archived at Zenodo. The link for all versions
 | What | DOI |
 |---|---|
 | The data record: every released file | [10.5281/zenodo.25524290](https://doi.org/10.5281/zenodo.25524290) |
-| Release v1.2.0 of this repository, which first records this result | listed on the all-versions page |
+| Release v1.2.0 of this repository, which first records this result | [10.5281/zenodo.25546369](https://doi.org/10.5281/zenodo.25546369) |
 
 The dataset: Y. Wang, J. Gu, L. Long, X. Li, L. Shen, Z. Fu, X. Zhou, X. Jiang. *FreshRetailNet-50K: A Stockout-Annotated Censored Demand Dataset for Latent Demand Recovery and Forecasting in Fresh Retail.* arXiv:2505.16319v6, 2026. Data licensed CC BY 4.0, credit to Dingdong.
