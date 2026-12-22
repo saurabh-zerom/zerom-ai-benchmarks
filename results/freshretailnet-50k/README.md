@@ -2,7 +2,7 @@
 
 [FreshRetailNet-50K](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K) is a public dataset from Dingdong: 50,000 store-product series of hourly fresh-retail sales, with stock-out flags. Its paper ([arXiv 2505.16319v6](https://arxiv.org/abs/2505.16319)) sets two tasks: recover the demand that stock-outs hide, then forecast the next seven days. The data is licensed CC BY 4.0, with credit to Dingdong.
 
-This benchmark has no leaderboard. We ran the paper's own code and protocol ourselves. This page is the summary. [Full results and protocol](FULL-RESULTS.md) holds every row, the baselines, the protocol, the commitments and the files that let anyone recompute the scores.
+We evaluated axon using the benchmark's own code and official protocol, and published the files that let anyone independently recompute the scores. This page is the summary. [Full results and protocol](FULL-RESULTS.md) holds every row, the baselines, the protocol, the commitments and the files that let anyone recompute the scores.
 
 ## What the results demonstrate
 
@@ -66,7 +66,7 @@ Does recovered demand help a forecaster that cannot see stock-outs? Official wee
 | The paper's TFT, three training seeds | 31.84% | 29.55% | 2.3 points |
 | Chronos-2, zero-shot, one run | 31.95% | 29.95% | 2.0 points |
 | The paper's DLinear, three seeds | 31.54% | 30.93% | 0.6 points |
-| For contrast: a LightGBM baseline that already reads stock-out hours | 27.58% | 27.65% | no further gain |
+| For contrast: a LightGBM baseline that already reads stock-out hours | 27.58% | 27.65% | – (already uses stock-out hours) |
 
 - Demand recovered by axon improved all three forecasters that cannot see stock-outs, cutting their error by 2% to 7%. A baseline that already reads stock-out hours gained nothing further.
 - Compared against TimesNet's recovered demand as the input, axon's named input matches it on Chronos-2 (29.95% each), overlaps within seed variance on TFT (28.88 to 30.36% against 28.80 to 29.46%, with both giving a lift of 2.3 to 2.7 points over raw sales), and trails slightly on DLinear (30.93% against 30.57%).
@@ -114,7 +114,12 @@ Everything needed is in this folder and its release:
 | [`MANIFEST.md`](MANIFEST.md) | Every released file, its fingerprint, and the number it supports |
 | [The data record](https://doi.org/10.5281/zenodo.25524290) | Every released file, 1.9 GB, archived at Zenodo. This folder holds the files that fit a repository, which are enough to recompute every score. |
 
-**What is not verified.** The recovered demand has not been checked on real stock-outs, where the truth is not seen. No party outside zerOm AI has yet reproduced these scores. How axon is built and trained is not published.
+## What we have validated, and what remains
+
+- **Demand recovery:** We tested recovery by deliberately hiding sales from in-stock hours, following the benchmark's methodology. Real stock-outs are different: actual unmet demand is never recorded, so this has not yet been validated against real stock-out events.
+- **Forecasting integration:** We tested axon's recovered demand with three research forecasting methods. Its impact on live planning, replenishment and ordering systems is yet to be evaluated.
+- **Dataset coverage:** The evaluation uses one public dataset from a single fresh-food retailer, covering approximately three months.
+- **Independent reproduction:** The benchmark data and evaluation files are publicly available for verification. No outside party has reproduced the scores yet.
 
 ## Citing
 

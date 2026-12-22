@@ -178,11 +178,13 @@ Run it in the environment the benchmark pins. `score.py` lists it.
 
 The files in `forecasts/`, `recovered-demand/` and `recovery/` are derived from FreshRetailNet-50K and are released under its licence, CC BY 4.0, with credit to Dingdong.
 
-## 6. What is not verified
+## 6. What we have validated, and what remains
 
-- The recovered demand has not been checked on real stock-outs.
-- No party outside zerOm AI has yet reproduced these scores.
-- Two of the paper's recovery baselines, ImputeFormer and SAITS, did not reproduce in our reruns. Neither is used in a comparison.
+- **Demand recovery:** We tested recovery by deliberately hiding sales from in-stock hours, following the benchmark's methodology. Real stock-outs are different: actual unmet demand is never recorded, so this has not yet been validated against real stock-out events.
+- **Forecasting integration:** We tested axon's recovered demand with three research forecasting methods. Its impact on live planning, replenishment and ordering systems is yet to be evaluated.
+- **Dataset coverage:** The evaluation uses one public dataset from a single fresh-food retailer, covering approximately three months.
+- **Independent reproduction:** The benchmark data and evaluation files are publicly available for verification. No outside party has reproduced the scores yet.
+- **Baselines:** Two of the paper's recovery baselines, ImputeFormer and SAITS, did not reproduce in our reruns. Neither is used in a comparison.
 
 ## References
 
