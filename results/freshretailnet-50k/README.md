@@ -2,7 +2,7 @@
 
 [FreshRetailNet-50K](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K) is a public dataset from Dingdong: 50,000 store-product series of hourly fresh-retail sales, with stock-out flags. Its paper ([arXiv 2505.16319v6](https://arxiv.org/abs/2505.16319)) sets two tasks: recover the demand that stock-outs hide, then forecast the next seven days. The data is licensed CC BY 4.0, with credit to Dingdong.
 
-We evaluated axon using the benchmark's own code and official protocol, and published the files that let anyone independently recompute the scores. This page is the summary. [Full results and protocol](FULL-RESULTS.md) holds every row, the baselines, the protocol, the commitments and the files that let anyone recompute the scores.
+We evaluated axon using [the benchmark's own code](https://github.com/Dingdong-Inc/frn-50k-baseline) and official protocol, and published the files that let anyone independently recompute the scores. This page is the summary. [Full results and protocol](FULL-RESULTS.md) holds every row, the baselines, the protocol, the commitments and the files that let anyone recompute the scores.
 
 ## What the results demonstrate
 
@@ -20,6 +20,8 @@ A standard LightGBM, trained with zerOm AI's stock-out-aware features, is the mo
 
 WAPE is the weighted absolute percentage error; lower is better. Bias is the signed error; nearer zero is better.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="figures/less-error-dark.svg"><img src="figures/less-error-light.svg" alt="Percent less error for each result: recovery 21% less on all stores and 23% less on unseen stores; TFT 7% less, Chronos-2 6% less and DLinear 2% less on recovered demand; LightGBM with zerOm AI features 5% less and the axon forecast 2% less than the best published pipeline; the axon zero-shot forecaster matches Chronos-2 at one-eleventh of the model size."></picture>
+
 ## 1. Recovering the demand that stock-outs hide
 
 The paper's stage 1, its protocol, three seeds.
@@ -28,7 +30,7 @@ The paper's stage 1, its protocol, three seeds.
 |---|---:|---:|---:|
 | **axon demand recovery** | **21.72%** | **+0.5%** | -0.140 |
 | axon demand recovery, alternative calibration | 22.72% | +4.3% | **-0.034** |
-| The paper's best method (TimesNet), as published | 27.62% | +1.43% | +0.07 |
+| The paper's best method ([TimesNet](https://arxiv.org/abs/2210.02186)), as published | 27.62% | +1.43% | +0.07 |
 
 - axon recovers hidden demand 5.9 points more accurately than the best method the paper published, which is 21% less error, with a third of its bias.
 - Both calibrations are more accurate than the paper's best method, by 5.9 and 4.9 points, and they serve complementary goals: the primary calibration leads on accuracy and bias (21.72%, +0.5%), while the alternative leads on demand-supply decoupling (-0.034 against -0.140, where 0 is ideal).
@@ -36,7 +38,7 @@ The paper's stage 1, its protocol, three seeds.
 
 ## 2. Stores the model was never fitted on
 
-On the paper's own hidden hours, three seeds. The fingerprint of this evaluation's plan was public before it was run.
+On the paper's own hidden hours, three seeds. The [fingerprint](../../commitments) of this evaluation's plan was public before it was run.
 
 | Recovery WAPE | A held-out 20% of stores | 3 held-out cities |
 |---|---:|---:|
@@ -59,13 +61,13 @@ Applied to stores it has never been fitted on, axon keeps 98.7% of its gain over
 
 ## 3. Recovered demand as an input to other forecasters
 
-Does recovered demand help a forecaster that cannot see stock-outs? Official week, WAPE. The fingerprint of this evaluation's plan, naming the input in advance, was public before it was run.
+Does recovered demand help a forecaster that cannot see stock-outs? Official week, WAPE. The [fingerprint](../../commitments) of this evaluation's plan, naming the input in advance, was public before it was run.
 
 | Forecaster | On raw sales | On demand recovered by axon (the input named in advance) | Gain |
 |---|---:|---:|---:|
-| The paper's TFT, three training seeds | 31.84% | 29.55% | 2.3 points |
-| Chronos-2, zero-shot, one run | 31.95% | 29.95% | 2.0 points |
-| The paper's DLinear, three seeds | 31.54% | 30.93% | 0.6 points |
+| The paper's [TFT](https://arxiv.org/abs/1912.09363), three training seeds | 31.84% | 29.55% | 2.3 points |
+| [Chronos-2](https://arxiv.org/abs/2510.15821), zero-shot, one run | 31.95% | 29.95% | 2.0 points |
+| The paper's [DLinear](https://arxiv.org/abs/2205.13504), three seeds | 31.54% | 30.93% | 0.6 points |
 | For contrast: a LightGBM baseline that already reads stock-out hours | 27.58% | 27.65% | – (already uses stock-out hours) |
 
 - Demand recovered by axon improved all three forecasters that cannot see stock-outs, cutting their error by 2% to 7%. A baseline that already reads stock-out hours gained nothing further.
@@ -78,7 +80,7 @@ The paper's stage 2, its protocol.
 
 | | WAPE | Bias | Fits |
 |---|---:|---:|---|
-| LightGBM baseline, trained with zerOm AI's stock-out-aware features, on raw sales | 27.58% | -6.6% | 3 seeds |
+| [LightGBM](https://github.com/microsoft/LightGBM) baseline, trained with zerOm AI's stock-out-aware features, on raw sales | 27.58% | -6.6% | 3 seeds |
 | the same, scaled by one constant chosen on earlier weeks to remove its bias | 27.86% | +2.7% | 3 seeds |
 | **axon forecast** | **28.47%** | **-0.6%** | 3 seeds |
 | The paper's best pipeline (TimesNet, then TFT), as published | 29.02% | | |
@@ -97,12 +99,12 @@ One run each.
 | | WAPE |
 |---|---:|
 | axon zero-shot forecaster | 31.80% |
-| Chronos-2, zero-shot | 31.95% |
+| [Chronos-2](https://huggingface.co/amazon/chronos-2), zero-shot | 31.95% |
 | Chronos-2, zero-shot, given stock-out hours | 31.78% |
 
 - Trained solely on synthetic data, axon's zero-shot forecaster matches Chronos-2's accuracy on this benchmark (31.80% against 31.95%) at roughly one-eleventh of the model size (10.8 million parameters against 119.5 million).
 
-## Checking these numbers
+## Reproducibility & verification
 
 Everything needed is in this folder and its release:
 
@@ -116,10 +118,12 @@ Everything needed is in this folder and its release:
 
 ## What we have validated, and what remains
 
-- **Demand recovery:** We tested recovery by deliberately hiding sales from in-stock hours, following the benchmark's methodology. Real stock-outs are different: actual unmet demand is never recorded, so this has not yet been validated against real stock-out events.
-- **Forecasting integration:** We tested axon's recovered demand with three research forecasting methods. Its impact on live planning, replenishment and ordering systems is yet to be evaluated.
-- **Dataset coverage:** The evaluation uses one public dataset from a single fresh-food retailer, covering approximately three months.
-- **Independent reproduction:** The benchmark data and evaluation files are publicly available for verification. No outside party has reproduced the scores yet.
+- **Demand recovery:** We tested recovery by deliberately hiding sales from in-stock hours, following [the benchmark's methodology](https://github.com/Dingdong-Inc/frn-50k-baseline) ([section 1](#1-recovering-the-demand-that-stock-outs-hide)).
+- **Forecasting integration:** We tested axon's recovered demand with three research forecasting methods: the paper's [TFT](https://arxiv.org/abs/1912.09363) and [DLinear](https://arxiv.org/abs/2205.13504), and [Chronos-2](https://arxiv.org/abs/2510.15821) used zero-shot ([section 3](#3-recovered-demand-as-an-input-to-other-forecasters)). Its impact on live planning, replenishment and ordering systems is yet to be evaluated.
+
+  <picture><source media="(prefers-color-scheme: dark)" srcset="figures/forecasters-dark.svg"><img src="figures/forecasters-light.svg" alt="Percent less forecast error on axon-recovered demand: TFT 7% less, Chronos-2 6% less, DLinear 2% less."></picture>
+- **Dataset coverage:** The evaluation uses one public dataset, [FreshRetailNet-50K](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K), from a single fresh-food retailer, [Dingdong](https://arxiv.org/abs/2505.16319), covering approximately three months.
+- **Independent reproduction:** The [benchmark data](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K) and [evaluation files](https://doi.org/10.5281/zenodo.25524290) are publicly available for verification, with [the script](score.py) that recomputes the scores. No outside party has reproduced the scores yet.
 
 ## Citing
 

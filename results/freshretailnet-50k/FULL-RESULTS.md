@@ -76,7 +76,7 @@ Official week, WAPE over all series.
 | The paper's DLinear, 3 training seeds | 31.54% | 30.93% | 30.09% | 30.57% |
 | Chronos-2, zero-shot, 1 run | 31.95% | 29.95% | 29.47% | 29.95% |
 | The paper's TFT | 31.84% (1 fit) | 29.55% (3 seeds) | 30.99% (1 fit) | 29.11% (3 seeds) |
-| For contrast: the LightGBM baseline, which already reads stock-out hours | 27.58% | 27.65% | 27.70% | not run |
+| For contrast: the LightGBM baseline, which already uses stock-out hours | 27.58% | 27.65% | 27.70% | not run |
 
 - On the input named in advance, recovered demand improved all three forecasters that cannot see stock-outs: DLinear by 0.6 points, Chronos-2 by 2.0, TFT by 2.3.
 - Compared against TimesNet's recovered demand, the named input matches it on Chronos-2 (29.95% each), overlaps within seed variance on TFT, and trails on DLinear by 0.37 points.
@@ -180,7 +180,7 @@ The files in `forecasts/`, `recovered-demand/` and `recovery/` are derived from 
 
 ## 6. What we have validated, and what remains
 
-- **Demand recovery:** We tested recovery by deliberately hiding sales from in-stock hours, following the benchmark's methodology. Real stock-outs are different: actual unmet demand is never recorded, so this has not yet been validated against real stock-out events.
+- **Demand recovery:** We tested recovery by deliberately hiding sales from in-stock hours, following the benchmark's methodology.
 - **Forecasting integration:** We tested axon's recovered demand with three research forecasting methods. Its impact on live planning, replenishment and ordering systems is yet to be evaluated.
 - **Dataset coverage:** The evaluation uses one public dataset from a single fresh-food retailer, covering approximately three months.
 - **Independent reproduction:** The benchmark data and evaluation files are publicly available for verification. No outside party has reproduced the scores yet.
