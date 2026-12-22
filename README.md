@@ -12,6 +12,7 @@ This repository lets anyone check our published numbers. It holds what a check n
 |---|---|
 | `commitments/` | Fingerprints of our frozen settings, published before a result is scored |
 | `results/fev-bench/` | axon-retail-pro on the fev-bench leaderboard |
+| `results/freshretailnet-50k/` | axon on FreshRetailNet-50K: demand recovery, forecasting, and the files to recompute the scores |
 
 More results are added here, one folder per benchmark, as they are released.
 

@@ -1,0 +1,75 @@
+Generating train split:   0%|          | 0/4500000 [00:00<?, ? examples/s]Generating train split:   2%|▏         | 100000/4500000 [00:00<00:04, 916321.09 examples/s]Generating train split:   7%|▋         | 295000/4500000 [00:00<00:02, 1497931.19 examples/s]Generating train split:  12%|█▏        | 520000/4500000 [00:00<00:02, 1832020.15 examples/s]Generating train split:  16%|█▋        | 739000/4500000 [00:00<00:01, 1964281.86 examples/s]Generating train split:  21%|██        | 948000/4500000 [00:00<00:01, 2005513.13 examples/s]Generating train split:  26%|██▌       | 1162000/4500000 [00:00<00:01, 2048897.29 examples/s]Generating train split:  31%|███       | 1379000/4500000 [00:00<00:01, 2083632.53 examples/s]Generating train split:  35%|███▌      | 1596000/4500000 [00:00<00:01, 1819934.90 examples/s]Generating train split:  40%|███▉      | 1799000/4500000 [00:00<00:01, 1876086.82 examples/s]Generating train split:  45%|████▍     | 2017000/4500000 [00:01<00:01, 1960688.98 examples/s]Generating train split:  50%|████▉     | 2228000/4500000 [00:01<00:01, 2000285.92 examples/s]Generating train split:  54%|█████▍    | 2436000/4500000 [00:01<00:01, 2018877.76 examples/s]Generating train split:  60%|█████▉    | 2693000/4500000 [00:01<00:00, 1897494.67 examples/s]Generating train split:  65%|██████▌   | 2946000/4500000 [00:01<00:00, 1819288.80 examples/s]Generating train split:  71%|███████   | 3187000/4500000 [00:01<00:00, 1742834.58 examples/s]Generating train split:  76%|███████▌  | 3406000/4500000 [00:01<00:00, 1647616.45 examples/s]Generating train split:  81%|████████  | 3638000/4500000 [00:02<00:00, 1612292.27 examples/s]Generating train split:  86%|████████▌ | 3879000/4500000 [00:02<00:00, 1605850.66 examples/s]Generating train split:  90%|█████████ | 4051000/4500000 [00:02<00:00, 1629670.04 examples/s]Generating train split:  95%|█████████▌| 4290000/4500000 [00:02<00:00, 1609758.53 examples/s]Generating train split:  99%|█████████▉| 4466000/4500000 [00:02<00:00, 1197200.92 examples/s]Generating train split: 100%|██████████| 4500000/4500000 [00:02<00:00, 1653413.05 examples/s]
+Generating eval split:   0%|          | 0/350000 [00:00<?, ? examples/s]Generating eval split:  45%|████▍     | 157000/350000 [00:00<00:00, 1565351.31 examples/s]Generating eval split:  92%|█████████▏| 323000/350000 [00:00<00:00, 1617717.25 examples/s]Generating eval split: 100%|██████████| 350000/350000 [00:00<00:00, 1617757.34 examples/s]cpu
+recovery   axon-recovery-alt_seed1_hourly_mean.npz              WAPE 0.2364  bias +0.0743
+recovery   axon-recovery-alt_seed1_hourly_median.npz            WAPE 0.2274  bias +0.0428
+recovery   axon-recovery-alt_seed2_hourly_mean.npz              WAPE 0.2356  bias +0.0727
+recovery   axon-recovery-alt_seed2_hourly_median.npz            WAPE 0.2266  bias +0.0414
+recovery   axon-recovery-alt_seed3_hourly_mean.npz              WAPE 0.2366  bias +0.0749
+recovery   axon-recovery-alt_seed3_hourly_median.npz            WAPE 0.2276  bias +0.0434
+recovery   axon-recovery_seed1_hourly_mean.npz                  WAPE 0.2172  bias +0.0041
+recovery   axon-recovery_seed1_hourly_median.npz                WAPE 0.2144  bias -0.0205
+recovery   axon-recovery_seed2_hourly_mean.npz                  WAPE 0.2176  bias +0.0057
+recovery   axon-recovery_seed2_hourly_median.npz                WAPE 0.2148  bias -0.0186
+recovery   axon-recovery_seed3_hourly_mean.npz                  WAPE 0.2168  bias +0.0051
+recovery   axon-recovery_seed3_hourly_median.npz                WAPE 0.2140  bias -0.0194
+recovery   timesnet-rerun_hourly.npz                            WAPE 0.2802  bias +0.0277
+decoupling axon-recovery-alt_seed1_daily_mean.parquet           -0.0325
+decoupling axon-recovery-alt_seed1_daily_median.parquet         -0.0336
+decoupling axon-recovery-alt_seed2_daily_mean.parquet           -0.0336
+decoupling axon-recovery-alt_seed2_daily_median.parquet         -0.0345
+decoupling axon-recovery-alt_seed3_daily_mean.parquet           -0.0328
+decoupling axon-recovery-alt_seed3_daily_median.parquet         -0.0339
+decoupling axon-recovery_seed1_daily_mean.parquet               -0.1390
+decoupling axon-recovery_seed1_daily_median.parquet             -0.1374
+decoupling axon-recovery_seed2_daily_mean.parquet               -0.1384
+decoupling axon-recovery_seed2_daily_median.parquet             -0.1367
+decoupling axon-recovery_seed3_daily_mean.parquet               -0.1423
+decoupling axon-recovery_seed3_daily_median.parquet             -0.1406
+decoupling timesnet-rerun_daily.parquet                         +0.0633
+
+forecast   axon-forecast_seed1.parquet                                    WAPE 0.2890  bias +0.0024  low 0.3692  high 0.2310
+forecast   axon-forecast_seed2.parquet                                    WAPE 0.2794  bias -0.0204  low 0.3580  high 0.2228
+forecast   axon-forecast_seed3.parquet                                    WAPE 0.2858  bias -0.0008  low 0.3687  high 0.2260
+forecast   axon-zero-shot.parquet                                         WAPE 0.3180  bias -0.1091  low 0.3879  high 0.2677
+forecast   chronos-2_on-axon-recovery-alt.parquet                         WAPE 0.2995  bias +0.0282  low 0.3844  high 0.2386
+forecast   chronos-2_on-axon-recovery.parquet                             WAPE 0.2947  bias +0.0074  low 0.3760  high 0.2364
+forecast   chronos-2_on-raw-sales.parquet                                 WAPE 0.3195  bias -0.0860  low 0.3906  high 0.2685
+forecast   chronos-2_on-raw-sales_given-stock-out-hours.parquet           WAPE 0.3178  bias -0.0906  low 0.3889  high 0.2668
+forecast   chronos-2_on-timesnet-recovery.parquet                         WAPE 0.2995  bias +0.0199  low 0.3826  high 0.2398
+forecast   dlinear_on-axon-recovery-alt_trainseed2025.parquet             WAPE 0.3094  bias +0.0735  low 0.4132  high 0.2351
+forecast   dlinear_on-axon-recovery-alt_trainseed2026.parquet             WAPE 0.3092  bias +0.0731  low 0.4131  high 0.2348
+forecast   dlinear_on-axon-recovery-alt_trainseed2027.parquet             WAPE 0.3094  bias +0.0734  low 0.4133  high 0.2350
+forecast   dlinear_on-axon-recovery_trainseed2025.parquet                 WAPE 0.3009  bias +0.0508  low 0.3978  high 0.2316
+forecast   dlinear_on-axon-recovery_trainseed2026.parquet                 WAPE 0.3009  bias +0.0500  low 0.3977  high 0.2316
+forecast   dlinear_on-axon-recovery_trainseed2027.parquet                 WAPE 0.3009  bias +0.0499  low 0.3977  high 0.2315
+forecast   dlinear_on-raw-sales_trainseed2025.parquet                     WAPE 0.3154  bias -0.0521  low 0.3971  high 0.2570
+forecast   dlinear_on-raw-sales_trainseed2026.parquet                     WAPE 0.3154  bias -0.0514  low 0.3974  high 0.2567
+forecast   dlinear_on-raw-sales_trainseed2027.parquet                     WAPE 0.3155  bias -0.0524  low 0.3971  high 0.2570
+forecast   dlinear_on-timesnet-recovery_trainseed2025.parquet             WAPE 0.3057  bias +0.0622  low 0.4047  high 0.2348
+forecast   dlinear_on-timesnet-recovery_trainseed2026.parquet             WAPE 0.3056  bias +0.0616  low 0.4047  high 0.2347
+forecast   dlinear_on-timesnet-recovery_trainseed2027.parquet             WAPE 0.3057  bias +0.0617  low 0.4047  high 0.2347
+forecast   lightgbm-baseline_on-axon-recovery-alt_seed1.parquet           WAPE 0.2758  bias -0.0544  low 0.3475  high 0.2242
+forecast   lightgbm-baseline_on-axon-recovery-alt_seed2.parquet           WAPE 0.2771  bias -0.0528  low 0.3474  high 0.2266
+forecast   lightgbm-baseline_on-axon-recovery-alt_seed3.parquet           WAPE 0.2765  bias -0.0547  low 0.3474  high 0.2255
+forecast   lightgbm-baseline_on-axon-recovery_seed1.parquet               WAPE 0.2770  bias -0.0562  low 0.3477  high 0.2262
+forecast   lightgbm-baseline_on-axon-recovery_seed2.parquet               WAPE 0.2769  bias -0.0543  low 0.3482  high 0.2257
+forecast   lightgbm-baseline_on-axon-recovery_seed3.parquet               WAPE 0.2769  bias -0.0575  low 0.3476  high 0.2261
+forecast   lightgbm-baseline_on-raw-sales_bias-corrected_seed1.parquet    WAPE 0.2779  bias +0.0246  low 0.3514  high 0.2250
+forecast   lightgbm-baseline_on-raw-sales_bias-corrected_seed2.parquet    WAPE 0.2796  bias +0.0299  low 0.3520  high 0.2275
+forecast   lightgbm-baseline_on-raw-sales_bias-corrected_seed3.parquet    WAPE 0.2784  bias +0.0266  low 0.3514  high 0.2260
+forecast   lightgbm-baseline_on-raw-sales_seed1.parquet                   WAPE 0.2757  bias -0.0687  low 0.3492  high 0.2228
+forecast   lightgbm-baseline_on-raw-sales_seed2.parquet                   WAPE 0.2759  bias -0.0638  low 0.3491  high 0.2232
+forecast   lightgbm-baseline_on-raw-sales_seed3.parquet                   WAPE 0.2758  bias -0.0668  low 0.3489  high 0.2233
+tft table  tft_on-axon-recovery-alt_trainseed2025.parquet                 WAPE 0.3036  bias +0.1009  (the benchmark's own score table)
+tft table  tft_on-axon-recovery-alt_trainseed2026.parquet                 WAPE 0.2888  bias +0.0399  (the benchmark's own score table)
+tft table  tft_on-axon-recovery-alt_trainseed2027.parquet                 WAPE 0.2941  bias +0.0434  (the benchmark's own score table)
+tft table  tft_on-axon-recovery_trainseed2025.parquet                     WAPE 0.3099  bias +0.1172  (the benchmark's own score table)
+tft table  tft_on-raw-sales_trainseed2025.parquet                         WAPE 0.3184  bias -0.0657  (the benchmark's own score table)
+tft table  tft_on-timesnet-recovery_trainseed2025.parquet                 WAPE 0.2946  bias +0.0689  (the benchmark's own score table)
+tft table  tft_on-timesnet-recovery_trainseed2026.parquet                 WAPE 0.2907  bias +0.0203  (the benchmark's own score table)
+tft table  tft_on-timesnet-recovery_trainseed2027.parquet                 WAPE 0.2880  bias +0.0101  (the benchmark's own score table)
+compared 237 published scores; largest difference 4.99e-06 (dlinear_on-axon-recovery_trainseed2025.parquet / high [1]); not scored here: 0
+
+# added 2026-12-22: the held-out step (score.py --part held-out), same fresh clone and dataset download
+recovery   timesnet-rerun @ held-out-cities                     WAPE 0.2949  bias +0.0028
+recovery   timesnet-rerun @ held-out-stores                     WAPE 0.2826  bias +0.0287
