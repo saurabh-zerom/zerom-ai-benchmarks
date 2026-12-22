@@ -26,7 +26,7 @@ WAPE is the weighted absolute percentage error; lower is better. Bias is the sig
 
 The paper's stage 1, its protocol, three seeds.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="figures/recovery-dark.svg"><img src="figures/recovery-light.svg" alt="Percent less recovery error: 21% less on all stores, 23% less on stores axon has never seen."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="figures/recovery-dark.svg"><img src="figures/recovery-light.svg" alt="Percent less recovery error: 21% less on all stores, 23% less on stores axon has never seen, 19% less in cities axon has never seen."></picture>
 
 | | WAPE | Bias | Decoupling (0 is best) |
 |---|---:|---:|---:|
