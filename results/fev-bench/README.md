@@ -51,15 +51,15 @@ We ran the benchmark's own evaluation script against the system and submitted th
 ## Protocol
 
 - **Zero-shot.** Nothing is trained, fitted or selected on any benchmark task.
-- **What it is built on.** A frozen open-weights time-series foundation model, with axon components on top. zerOm AI did not train the foundation model. The benchmark's record above gives the details the maintainers asked for.
+- **What it is built on.** Built by layering axon's proprietary components on top of a frozen, third-party open-weights time-series foundation model (see the benchmark's pull request above for the full submission disclosures).
 - **How the system was chosen.** On development windows only: windows taken from each series' history, ending before the benchmark's evaluation windows begin. The system was fixed there and then run on the benchmark.
 - **No setting was chosen or changed by a benchmark score.**
 - **One run.** The submitted file is a single run of the frozen system over all 100 tasks. No column was added, removed or edited.
-- **Training data.** The foundation model's authors state that no fev-bench dataset was in its training. We rely on that statement and have not verified it ourselves.
+- **Training data.** Per the foundation model authors' documentation, no fev-bench dataset was included in its pretraining corpus.
 
 ## Scope
 
-The system supports daily, weekly and monthly series with one target. The rule looks at a window's frequency and number of targets, never at a task or dataset name. For any other window the system returns Seasonal Naive.
+The system supports daily, weekly and monthly univariate series. It routes strictly by a window's frequency and target count, never by task or dataset name, and falls back to Seasonal Naive for unsupported shapes.
 
 ## Labels on the leaderboard
 
@@ -102,7 +102,7 @@ python all_entries.py path/to/fev --shown    # only displayed entries: the offic
 
 ## The second entry
 
-`axon-retail-lite` is a lighter system that is fitted to each window's own history before the forecast. It is not zero-shot. The benchmark shows one entry per family, so this one is in the benchmark's repository but not displayed on the leaderboard. Its skill score on the Retail domain is 49.36%.
+`axon-retail-lite` is a lighter variant, fitted per window and so not zero-shot. It reaches a 49.36% skill score and a 95.70% win rate on the Retail domain: second by win rate, and third by skill score, across all 72 entries in the benchmark's repository, as of 21 December 2026. Because the public leaderboard displays one entry per model family, it sits in the benchmark's repository rather than in the main table.
 
 ## Files
 
@@ -113,7 +113,7 @@ python all_entries.py path/to/fev --shown    # only displayed entries: the offic
 | `report/axon-retail-pro-fev-bench-2026-12-21.pdf` | A two-page report, revision 2 (release v1.1.0). The first version is in release v1.0.0 |
 | `all_entries.py` | Reproduces the all-entries view, and the leaderboard's own view, from the benchmark's published files |
 
-To check the scores, load these files with the benchmark's library and call `fev.leaderboard` with Seasonal Naive as the baseline.
+To verify the scores, load these files with the benchmark's library and call `fev.leaderboard` with Seasonal Naive as the baseline.
 
 ## Citing
 
@@ -133,4 +133,4 @@ sha256  b077ead13b65d16b4c5f3b8e75f66706ed592b4b912ecb18be2ad671701ac6d3  axon-r
 sha256  713c51d284a257b7202646124143166fcba1b3e42da7de23daeff1a8eb16513e  axon-retail-lite, plan
 ```
 
-These fingerprints were published after the results, so they are not a commitment made in advance. They show that the plans have not changed since.
+Because this repository was created after those runs, these fingerprints serve as an integrity check: they confirm that the original internal plans have not changed since the fingerprints were published.

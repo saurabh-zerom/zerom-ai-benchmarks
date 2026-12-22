@@ -178,7 +178,7 @@ Run it in the environment the benchmark pins. `score.py` lists it.
 
 The files in `forecasts/`, `recovered-demand/` and `recovery/` are derived from FreshRetailNet-50K and are released under its licence, CC BY 4.0, with credit to Dingdong.
 
-## 6. What we have validated, and what remains
+## 6. Evaluation scope
 
 - **Demand recovery:** We tested recovery by deliberately hiding sales from in-stock hours, following the benchmark's methodology.
 - **Forecasting integration:** We tested axon's recovered demand with three research forecasting methods. Its impact on live planning, replenishment and ordering systems is yet to be evaluated.

@@ -116,7 +116,7 @@ Everything needed is in this folder and its release:
 | [`MANIFEST.md`](MANIFEST.md) | Every released file, its fingerprint, and the number it supports |
 | [The data record](https://doi.org/10.5281/zenodo.25524290) | Every released file, 1.9 GB, archived at Zenodo. This folder holds the files that fit a repository, which are enough to recompute every score. |
 
-## What we have validated, and what remains
+## Evaluation scope
 
 - **Demand recovery:** We tested recovery by deliberately hiding sales from in-stock hours, following [the benchmark's methodology](https://github.com/Dingdong-Inc/frn-50k-baseline) ([section 1](#1-recovering-the-demand-that-stock-outs-hide)).
 - **Forecasting integration:** We tested axon's recovered demand with three research forecasting methods: the paper's [TFT](https://arxiv.org/abs/1912.09363) and [DLinear](https://arxiv.org/abs/2205.13504), and [Chronos-2](https://arxiv.org/abs/2510.15821) used zero-shot ([section 3](#3-recovered-demand-as-an-input-to-other-forecasters)). Its impact on live planning, replenishment and ordering systems is yet to be evaluated.

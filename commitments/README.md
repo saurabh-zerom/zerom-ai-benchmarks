@@ -29,7 +29,7 @@ sha256  <64 hex characters>  pre-registration
 sha256  <64 hex characters>  settings
 ```
 
-## How to check one
+## How to verify one
 
 Download the published pre-registration and run:
 
