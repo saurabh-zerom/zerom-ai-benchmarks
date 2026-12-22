@@ -1,0 +1,5 @@
+benchmark: FreshRetailNet-50K
+evaluation: lightgbm-bias-corrected
+committed: 2026-12-22
+sha256  5380e360f535188ae48fbbb9969d0e735875699cff47b0360df4f24df92f494d  pre-registration
+sha256  8a5b1d23a2cea70be82412f489f8f0e0a8d89ef8e333d7a43705c9186598edf1  settings
