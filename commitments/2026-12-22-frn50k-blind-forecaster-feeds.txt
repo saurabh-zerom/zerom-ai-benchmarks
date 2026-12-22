@@ -1,0 +1,5 @@
+benchmark: FreshRetailNet-50K
+evaluation: blind-forecaster-feeds
+committed: 2026-12-22
+sha256  0d851406559335cd0d70f315b51f90e9898bd40a5632570bff638c45e9204274  pre-registration
+sha256  ab8a565f446d9ef794e265a32c0fe5a0e2ec1c71ded793147643ff21c93d9b8d  settings
