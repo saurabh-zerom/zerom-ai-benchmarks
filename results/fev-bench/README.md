@@ -17,6 +17,8 @@ Skill score is the improvement over Seasonal Naive on the Scaled Quantile Loss, 
 
 ### The Retail leaderboard, top 10, as shown on 21 December 2026
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="figures/leaderboard-top10-dark.svg"><img src="figures/leaderboard-top10-light.svg" alt="The top ten of the Retail leaderboard on 21 December 2026 by win rate and skill score. axon-retail-pro is first on both, at 96.3% and 49.64%. The table below gives every value."></picture>
+
 All model types and non-commercial models switched on. Ordered by win rate, as the leaderboard orders it.
 
 | # | Model | Win rate (%) | Skill score (%) | Type |
@@ -70,6 +72,8 @@ The system supports daily, weekly and monthly univariate series. It routes stric
 | Non-commercial | Available for evaluation on request; other use by agreement. |
 
 ## All entries, including those the leaderboard does not display
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="figures/all-entries-dark.svg"><img src="figures/all-entries-light.svg" alt="The five highest-ranked of all 72 entries by win rate, with skill score. axon-retail-pro is first and axon-retail-lite second by win rate. The table below gives every value."></picture>
 
 Retail tasks, as of 21 December 2026. The five highest-ranked by win rate, out of all 72 entries in [the benchmark's repository](https://github.com/autogluon/fev/tree/main/benchmarks/fev_bench/results). The official leaderboard displays 51 of them, and this view also counts the other 21.
 
