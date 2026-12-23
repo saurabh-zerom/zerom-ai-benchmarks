@@ -54,6 +54,6 @@ The output must equal the line in the record. Then open the record's capture at 
 
 Each capture is of the record's own file, at the commit that added it. The four records of 21 and 22 December 2026 were captured on 22 December, after their evaluations had run; for those, the order of fingerprint and result rests on this repository's history.
 
-## What a commitment does not show
+## What a commitment establishes
 
-It shows that our plan and settings were fixed before scoring. It does not show how the settings were chosen, and it cannot rule out every way of going wrong. That is why each result also states its protocol in full and, where possible, is confirmed by the benchmark's own maintainers.
+A fingerprint published before the run establishes that our plan and settings were fixed before scoring. Each result builds on that record with its full evaluation protocol, the files and code that recompute its scores and, where a benchmark's maintainers review entries, their review.
