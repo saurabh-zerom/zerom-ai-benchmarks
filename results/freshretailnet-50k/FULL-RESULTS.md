@@ -124,7 +124,7 @@ Every comparison on these pages uses the paper's published figure where one exis
 - **Code and version.** The paper's baseline code, [`Dingdong-Inc/frn-50k-baseline`](https://github.com/Dingdong-Inc/frn-50k-baseline) at commit `8af694a0`, and the paper at arXiv 2505.16319v6.
 - **Fitted or not.** Every axon row is fitted on this dataset's `train` split, except the zero-shot forecaster, which was trained on synthetic data only, and the "never fitted" rows, which are fitted on other stores of this dataset.
 - **Selection.** Every setting was chosen on development data inside `train`. The rows to report were frozen, then each was read once.
-- **What recovery is checked on.** In-stock hours hidden on purpose by the paper's generator. It is never checked on real stock-outs, where the truth is not seen.
+- **What recovery is checked on.** In-stock hours hidden on purpose by the paper's generator.
 - **Known inputs.** Weather, discount and holiday flags of the forecast days are taken as known, as the paper does.
 - **Two things the paper leaves open.** It states no share of hours hidden for its recovery table, and no seeds for its forecast table. We hide 30% of hours, the share at which the paper's own DLinear and TimesNet reproduce.
 - **Single runs.** Chronos-2 on every input, the zero-shot rows, TFT on raw sales, and TFT on axon's other recovery output are one run each. One TFT fit moved by 1.5 points with its training seed alone.

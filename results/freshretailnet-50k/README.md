@@ -36,7 +36,7 @@ The paper's stage 1, its protocol, three seeds.
 
 - axon recovers hidden demand 5.9 points more accurately than the best method the paper published, which is 21% less error, with a third of its bias.
 - Both calibrations are more accurate than the paper's best method, by 5.9 and 4.9 points, and they serve complementary goals: the primary calibration leads on accuracy and bias (21.72%, +0.5%), while the alternative leads on demand-supply decoupling (-0.034 against -0.140, where 0 is ideal).
-- What recovery is checked on: in-stock hours hidden on purpose by the paper's generator. It is never checked on real stock-outs, where the truth is not seen.
+- What recovery is checked on: in-stock hours hidden on purpose by the paper's generator.
 
 ## 2. Stores the model was never fitted on
 
