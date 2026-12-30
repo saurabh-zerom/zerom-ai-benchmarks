@@ -73,8 +73,8 @@ Setups 1 to 4 are `rung1`, `rung2`, `rung3` and `rung3-persistent` in the score 
 | w1 · Lift kept without displays (error, points) | 3 | 1.39 | 5.18 | 4.08 to 5.48 | 0 | 0 of 5 | yes | yes |
 | w3 · Keep only the winners (error on the change, units) | 2 | 2,409 | 9,835 | 91 to 12,966 | 0 | 1 of 5 | yes | yes |
 | w3 · Keep only the winners (error on the change, units) | 3 | 2,926 | 761 | 0 to 71,050 | 0 | 3 of 5 | **no** | no |
-| w4 · Roll-out to five new stores (error, as a share of the truth) | 2 | +36.6% | +29.0% | +8.9% to +402.5% | 0 | 3 of 5 | **no** | no |
-| w4 · Roll-out to five new stores (error, as a share of the truth) | 3 | +1.7% | +278.4% | +197.9% to +796.7% | 0 | 0 of 5 | yes | yes |
+| w4 · Promo rollout to five more stores (error, as a share of the truth) | 2 | +36.6% | +29.0% | +8.9% to +402.5% | 0 | 3 of 5 | **no** | no |
+| w4 · Promo rollout to five more stores (error, as a share of the truth) | 3 | +1.7% | +278.4% | +197.9% to +796.7% | 0 | 0 of 5 | yes | yes |
 
 - axon closer than Sonnet's median: **12 of 14**. At most half of it: 8.
 - Sonnet's median closer: w3 whatif-rung3, w4 whatif-rung2.
