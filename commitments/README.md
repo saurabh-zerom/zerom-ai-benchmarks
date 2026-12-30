@@ -52,6 +52,7 @@ The output must equal the line in the record. Then open the record's capture at 
 | `2026-12-22-frn50k-lightgbm-bias-corrected.txt` | 2026-12-22 10:03 | [archive](https://web.archive.org/web/20261222100320/https://raw.githubusercontent.com/saurabh-zerom/zerom-ai-benchmarks/32e21a740a7da027f6dc8a51ab2f9a6264c89db6/commitments/2026-12-22-frn50k-lightgbm-bias-corrected.txt) |
 | `2026-12-22-frn50k-blind-forecaster-feeds.txt` | 2026-12-22 10:03 | [archive](https://web.archive.org/web/20261222100334/https://raw.githubusercontent.com/saurabh-zerom/zerom-ai-benchmarks/f2a6913bb315358ab34578edda71eb5901237a05/commitments/2026-12-22-frn50k-blind-forecaster-feeds.txt) |
 | `2026-12-30-llm-reasoning-risk-gemini-arm.txt` | 2026-12-30 07:57 | [archive](https://web.archive.org/web/20261230075724/https://raw.githubusercontent.com/saurabh-zerom/zerom-ai-benchmarks/e2a71e47ba6ad80db2b2b3142c4fdacab4422800/commitments/2026-12-30-llm-reasoning-risk-gemini-arm.txt) |
+| `2026-12-30-llm-reasoning-risk-gemini-arm-cap.txt` | 2026-12-30 14:19 | [archive](https://web.archive.org/web/20261230141939/https://raw.githubusercontent.com/saurabh-zerom/zerom-ai-benchmarks/35a4d21ba90247b8894a58d732b8d53d270522f6/commitments/2026-12-30-llm-reasoning-risk-gemini-arm-cap.txt) |
 
 Each capture is of the record's own file, at the commit that added it. The four records of 21 and 22 December 2026 were captured on 22 December, after their evaluations had run; for those, the order of fingerprint and result rests on this repository's history.
 
