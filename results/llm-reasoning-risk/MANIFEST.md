@@ -14,7 +14,7 @@ Nothing here was fitted or newly scored for the release, except two readings of 
 
 | File | Size | SHA-256 | What it is |
 |---|---:|---|---|
-| `README.md` | 18 KB | `4fa58e711cf811b18818de932637a04a26a6a06e1ee28cbf6e4ee98771c44fc6` | the summary page |
+| `README.md` | 18 KB | `942d9b50554ad5bd9dc9c2738c4d9aa83d81e70683615cd0819c6abaae56265c` | the summary page |
 | `FULL-RESULTS.md` | 10 KB | `3c040da4db802f3463b00d70e5058c3940c420fd307fcd0e63b6ae8059609e2e` | every table, written from expected.json |
 | `PROTOCOL.md` | 13 KB | `c4be62d3682632db7450d15f27b62e73c766de778b937f881f93456528dc2023` | how the test was built and scored |
 | `LICENSE-NOTE.md` | 1 KB | `ec560269ef318a0050cf2abf0ab13a1959ab0edef5504a3182672fa704595577` | licence and credit |

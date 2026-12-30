@@ -13,7 +13,7 @@ This repository lets anyone independently verify our published numbers. It inclu
 | `commitments/` | Fingerprints of our frozen settings, published before a result is scored |
 | `results/fev-bench/` | axon-retail-pro on the fev-bench leaderboard: 1st in Retail, as of 21 December 2026 |
 | `results/freshretailnet-50k/` | axon on FreshRetailNet-50K: 21% lower recovery error, transfer to unseen stores, and the scoring files |
-| `results/llm-reasoning-risk/` | axon and Claude Sonnet 5.6 on retail decisions with planted, known answers: axon closer on 12 of 14 decisions, and the scoring files |
+| `results/llm-reasoning-risk/` | axon and Claude Sonnet 5.6 on retail decisions with planted, known answers: how repeatable and usable the answers are, and the scoring files |
 
 More results are added here, one folder per benchmark, as they are released.
 
