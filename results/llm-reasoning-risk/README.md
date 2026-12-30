@@ -112,6 +112,10 @@ The standalone scoring script recomputes every published summary figure from the
 
 ## Citing
 
-Each release of this repository is archived at Zenodo. The link for all versions is [10.5281/zenodo.25468469](https://doi.org/10.5281/zenodo.25468469); it always opens the latest release. The DOI of the release that first records this result will be listed here once that release is archived.
+Each release of this repository is archived at Zenodo. The link for all versions is [10.5281/zenodo.25468469](https://doi.org/10.5281/zenodo.25468469); it always opens the latest release.
+
+| What | DOI |
+|---|---|
+| Release v1.3.0 of this repository, which first records this result | [10.5281/zenodo.25778597](https://doi.org/10.5281/zenodo.25778597) |
 
 The dataset: Y. Wang, J. Gu, L. Long, X. Li, L. Shen, Z. Fu, X. Zhou, X. Jiang. *FreshRetailNet-50K: A Stockout-Annotated Censored Demand Dataset for Latent Demand Recovery and Forecasting in Fresh Retail.* arXiv:2505.16319v6, 2026. Data licensed CC BY 4.0, credit to Dingdong.
