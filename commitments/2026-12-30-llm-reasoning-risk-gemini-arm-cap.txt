@@ -1,0 +1,6 @@
+benchmark: llm-reasoning-risk (FreshRetailNet-50K and planted-campaign test files)
+evaluation: gemini-arm, amendment during the batch: the spend cap raised from USD 50 to 75; nothing else changed
+committed: 2026-12-30, after 62 of the 154 runs, before any run on the 14 decisions, before any Gemini answer was scored
+sha256  e1da32960a84efb77944cee51be0f8200092e555489099069d59d6b5632e37f9  pre-registration (with the amendment)
+sha256  a39ba18ac4e7c8751246e5cb9e36ca6f2a7fd3aa5f834f4296150288f7b807d7  settings (the run harness, arms.py, with the new cap)
+sha256  57416a31240f5f0eac62e95f340a179ffd77ff4c700e2699bbda29cdbbb2ac69  settings (the run harness, unit_arms.py, unchanged)
