@@ -1,0 +1,6 @@
+benchmark: llm-reasoning-risk (FreshRetailNet-50K and planted-campaign test files)
+evaluation: gemini-arm (gemini-3.8-flash on the published test files, 154 runs)
+committed: 2026-12-30
+sha256  4b256254bdec82b1907c52537a1c58eaa0cad87c44d10bf72548104c3d4a5d3d  pre-registration
+sha256  31b4626c7ee3956efb224e1081a795a4d582bbc4f28d4134ff2fac21898df4be  settings (the run harness, arms.py)
+sha256  57416a31240f5f0eac62e95f340a179ffd77ff4c700e2699bbda29cdbbb2ac69  settings (the run harness, unit_arms.py)
