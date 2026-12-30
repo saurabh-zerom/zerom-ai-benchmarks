@@ -1,0 +1,19 @@
+benchmark: llm-reasoning-risk (FreshRetailNet-50K and planted-campaign packs)
+published: with the results. The times below are the private repository's commit times.
+file: the pre-registration (private; it names how axon is built). One line per commit that changed it.
+
+commit c64ed57f69b0  2026-12-28T07:01:45+05:30  sha256  e64e657550efbd6e47d5a902395111ca0ae1cca2c12442b09c1cc549c968265e  pre-registration
+commit b90846a21c4a  2026-12-28T09:00:28+05:30  sha256  42564fafeae720ddc0cd408cb16b0e29ef2eee810026615c4ad484d2eb9fc0a9  pre-registration
+commit 418ff708c643  2026-12-28T10:22:07+05:30  sha256  e628ed9c19aacf854a940311a6d79042739885703075e3ab07fde98649618a25  pre-registration
+commit 5fe8d48e7efc  2026-12-28T11:25:04+05:30  sha256  fb986ac8ca228d6bdc47f3f960dca4036a4931834e652b03d3e9deb26e799830  pre-registration
+commit 813f91153dfe  2026-12-28T15:32:49+05:30  sha256  2e2f72e60e93e04e777c926cdaaf452ef4f2b88394afea1ab3e2796e939b28f5  pre-registration
+commit 37d8b46049b7  2026-12-28T15:35:09+05:30  sha256  4680ba0fe91fd22be6b4b0155e10784007ef1106fb3c33b7742cf720e94981d0  pre-registration
+commit 5cc4e6701285  2026-12-28T15:55:34+05:30  sha256  15ae9d6bb1deea147a94d2ba95141d840dee57b0cc6a2c76a1b90b3e751b97ce  pre-registration
+commit a9bda60e584d  2026-12-28T18:20:07+05:30  sha256  8b5849c052e3d8aa79b05f3e695cba7ca5d83da82844ba8bfa258ccd82a053be  pre-registration
+commit e1146ba7f8e8  2026-12-28T20:50:20+05:30  sha256  f5f892e78c5e21652124d09508ea87d9f7e8c3323d871de1d1b2d75da1cc552a  pre-registration
+commit 56b86a469684  2026-12-28T20:58:09+05:30  sha256  8e1055e52d5a281fe3e4e1f10d32152179f181caf6024c88bdb5db79a21b67d4  pre-registration
+commit 2fe07543b248  2026-12-29T04:55:46+05:30  sha256  6f75f207b708bbcbd9ec5e516852e92344fc4cca558fdcdfa4784c7b0407a7aa  pre-registration
+commit d02a3c2a42b7  2026-12-29T07:09:47+05:30  sha256  45b01f7f3ff292b70c1f794b351869ede9a90362b597ad92f8b8aae045ecaa36  pre-registration
+commit 02f86840e754  2026-12-29T16:55:43+05:30  sha256  aff67600ba4af9538b786c46f10c7da97c419fcba520542c55a19218428d5c7d  pre-registration
+commit 616a1147296a  2026-12-29T21:33:59+05:30  sha256  552720e33b87a1bc57258080eb81025ec20c615c4186382ebc508c440bdb6e38  pre-registration
+commit e7ef309a86c5  2026-12-29T23:58:41+05:30  sha256  d80490755b4e2a3bc37bd2d63732bb3c6fc4133ab327b0096b55281fea867d96  pre-registration

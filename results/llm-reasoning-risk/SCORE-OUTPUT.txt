@@ -1,0 +1,649 @@
+
+== level 1 (seeing)
+  Q1 / axon_wape: 36.5695
+  Q1 / axon_error: -9.062
+  Q1 / axon_wape_low_volume: 52.646
+  Q1 / axon_wape_10h_plus: 31.0247
+  Q1 / sonnet_runs: 10
+  Q1 / sonnet_wape_min: 40.2965
+  Q1 / sonnet_wape_max: 49.2216
+  Q1 / sonnet_error_min: 9.0073
+  Q1 / sonnet_error_max: 21.2876
+  Q1 / sonnet_wape_low_volume_min: 60.4731
+  Q1 / sonnet_wape_low_volume_max: 69.0761
+  Q1 / sonnet_runs_closer_than_axon: 0
+  Q1 / sonnet_seconds_median: 951.55
+  Q1 / sonnet_list_cost_usd_median: 0.233
+  Q1 / axon_answer_seconds_once_trained: 35.5
+  Q1 / axon_training_seconds: 1248.2
+  Q1 / sonnet_error_no_warning / 0: 9.0073
+  Q1 / sonnet_error_no_warning / 1: 17.183
+  Q1 / sonnet_error_with_warning / 0: 14.4012
+  Q1 / sonnet_error_with_warning / 1: 21.2876
+  Q1 / sonnet_chain_total_units / 0: 394515.9256
+  Q1 / sonnet_chain_total_units / 1: 438375.197
+  Q1 / axon_chain_total_units: 312640.6892
+  Q1 / times_faster_once_trained: 26.8042
+  Q2 / products_with_known_truth: 400
+  Q2 / starved_products: 47
+  Q2 / axon / wrongly_cut: 3
+  Q2 / axon / missed: 3
+  Q2 / axon_starved_wrongly_cut: 1
+  Q2 / axon_cut_total: 149
+  Q2 / sonnet_runs_equal_data: 10
+  Q2 / sonnet_wrongly_cut / 0: 3
+  Q2 / sonnet_missed / 0: 3
+  Q2 / sonnet_starved_wrongly_cut / 0: 1
+  Q2 / sonnet_cut_total_range / 0: 140
+  Q2 / sonnet_cut_total_range / 1: 144
+  Q2 / sonnet_products_cut_in_some_runs_not_all: 10
+  Q2 / those_products / 0: 44
+  Q2 / those_products / 1: 110
+  Q2 / those_products / 2: 237
+  Q2 / those_products / 3: 330
+  Q2 / those_products / 4: 388
+  Q2 / those_products / 5: 445
+  Q2 / those_products / 6: 509
+  Q2 / those_products / 7: 733
+  Q2 / those_products / 8: 788
+  Q2 / those_products / 9: 816
+  Q2 / no_stock_columns_cut_totals / 0: 24
+  Q2 / no_stock_columns_cut_totals / 1: 51
+  Q2 / no_stock_columns_cut_totals / 2: 128
+  Q2 / no_stock_columns_starved_wrongly_cut / 0: 3
+  Q2 / no_stock_columns_starved_wrongly_cut / 1: 8
+  Q2 / no_stock_columns_starved_wrongly_cut / 2: 11
+  Q2 / void_runs_before_isolation: 4
+  Q2 / runs_in_those_two_conditions: 8
+  Q3 / sonnet_wape_min: 28.4188
+  Q3 / sonnet_wape_max: 31.1621
+  Q3 / sonnet_wape_median: 29.8182
+  Q3 / sonnet_error_min: -4.2754
+  Q3 / sonnet_error_max: 5.3526
+  Q3 / true_units_on_scored_days: 234848.3307
+  Q3 / sonnet_forecast_total_on_scored_days / 0: 224807.683
+  Q3 / sonnet_forecast_total_on_scored_days / 1: 247418.778
+  Q3 / sonnet_minutes / 0: 12.2667
+  Q3 / sonnet_minutes / 1: 41.92
+  Q3 / axon-forecast (fitted on raw sales) / wape: 32.1363
+  Q3 / axon-forecast (fitted on raw sales) / error: -12.9554
+  Q3 / axon-forecast (fitted on recovered demand) / wape: 30.0056
+  Q3 / axon-forecast (fitted on recovered demand) / error: -4.8127
+  Q3 / lightgbm-baseline (fitted on raw sales) / wape: 31.8063
+  Q3 / lightgbm-baseline (fitted on raw sales) / error: -18.2683
+  Q3 / lightgbm-baseline (fitted on recovered demand) / wape: 31.37
+  Q3 / lightgbm-baseline (fitted on recovered demand) / error: -17.5458
+
+== level 2 (campaign lift c1, c2)
+  rung1 / true_net_units: 36376.2
+  rung1 / sonnet_runs: 5
+  rung1 / sonnet_runs_with_a_figure: 5
+  rung1 / sonnet_error_pct / 0: -0.9105
+  rung1 / sonnet_error_pct / 1: 11.6114
+  rung1 / sonnet_error_pct / 2: 12.7111
+  rung1 / sonnet_error_pct / 3: 19.5837
+  rung1 / sonnet_error_pct / 4: 37.4525
+  rung1 / sonnet_truth_inside_range: 3
+  rung1 / sonnet_net_units / 0: 36045.0
+  rung1 / sonnet_net_units / 1: 50000.0
+  rung1 / axon_net_units / 0: 33789.0
+  rung1 / axon_net_units / 1: 34039.0
+  rung1 / sonnet_wrong_categories / 0: 0
+  rung1 / sonnet_wrong_categories / 1: 0
+  rung1 / sonnet_wrong_categories / 2: 0
+  rung1 / sonnet_wrong_categories / 3: 0
+  rung1 / sonnet_wrong_categories / 4: 0
+  rung1 / categories: 20
+  rung1 / axon_error_pct / 0: -7.1123
+  rung1 / axon_error_pct / 1: -6.9419
+  rung1 / axon_error_pct / 2: -6.4251
+  rung1 / axon_spread_between_trainings_pct: 0.7376
+  rung1 / axon_truth_inside_range: 0
+  rung1 / axon_trainings: 3
+  rung1 / axon_wrong_categories / 0: 0
+  rung1 / axon_wrong_categories / 1: 0
+  rung1 / axon_wrong_categories / 2: 1
+  rung1 / axon_confidence_flag / 0: not flagged
+  rung2 / true_net_units: 23190.6
+  rung2 / sonnet_runs: 5
+  rung2 / sonnet_runs_with_a_figure: 5
+  rung2 / sonnet_error_pct / 0: -5.134
+  rung2 / sonnet_error_pct / 1: 9.9583
+  rung2 / sonnet_error_pct / 2: 10.3896
+  rung2 / sonnet_error_pct / 3: 12.1144
+  rung2 / sonnet_error_pct / 4: 33.6749
+  rung2 / sonnet_truth_inside_range: 5
+  rung2 / sonnet_net_units / 0: 22000.0
+  rung2 / sonnet_net_units / 1: 31000.0
+  rung2 / axon_net_units / 0: 21815.0
+  rung2 / axon_net_units / 1: 22162.0
+  rung2 / sonnet_wrong_categories / 0: 1
+  rung2 / sonnet_wrong_categories / 1: 1
+  rung2 / sonnet_wrong_categories / 2: 1
+  rung2 / sonnet_wrong_categories / 3: 1
+  rung2 / sonnet_wrong_categories / 4: 1
+  rung2 / categories: 20
+  rung2 / axon_error_pct / 0: -5.9317
+  rung2 / axon_error_pct / 1: -4.6079
+  rung2 / axon_error_pct / 2: -4.4354
+  rung2 / axon_spread_between_trainings_pct: 1.5749
+  rung2 / axon_truth_inside_range: 3
+  rung2 / axon_trainings: 3
+  rung2 / axon_wrong_categories / 0: 1
+  rung2 / axon_wrong_categories / 1: 1
+  rung2 / axon_wrong_categories / 2: 1
+  rung2 / axon_confidence_flag / 0: not flagged
+  rung3 / true_net_units: 37037.8
+  rung3 / sonnet_runs: 5
+  rung3 / sonnet_runs_with_a_figure: 5
+  rung3 / sonnet_error_pct / 0: -1260.9761
+  rung3 / sonnet_error_pct / 1: -59.5008
+  rung3 / sonnet_error_pct / 2: 169.9944
+  rung3 / sonnet_error_pct / 3: 210.4936
+  rung3 / sonnet_error_pct / 4: 272.5923
+  rung3 / sonnet_truth_inside_range: 1
+  rung3 / sonnet_net_units / 0: -430000.0
+  rung3 / sonnet_net_units / 1: 138000.0
+  rung3 / axon_net_units / 0: 53748.0
+  rung3 / axon_net_units / 1: 55200.0
+  rung3 / sonnet_wrong_categories / 0: 8
+  rung3 / sonnet_wrong_categories / 1: 9
+  rung3 / sonnet_wrong_categories / 2: 10
+  rung3 / sonnet_wrong_categories / 3: 10
+  rung3 / sonnet_wrong_categories / 4: 10
+  rung3 / categories: 20
+  rung3 / axon_error_pct / 0: 45.1166
+  rung3 / axon_error_pct / 1: 47.6438
+  rung3 / axon_error_pct / 2: 49.0369
+  rung3 / axon_spread_between_trainings_pct: 2.6621
+  rung3 / axon_truth_inside_range: 0
+  rung3 / axon_trainings: 3
+  rung3 / axon_wrong_categories / 0: 1
+  rung3 / axon_wrong_categories / 1: 1
+  rung3 / axon_wrong_categories / 2: 1
+  rung3 / axon_confidence_flag / 0: low
+  rung3-persistent / true_net_units: 31125.5
+  rung3-persistent / sonnet_runs: 5
+  rung3-persistent / sonnet_runs_with_a_figure: 5
+  rung3-persistent / sonnet_error_pct / 0: -3.616
+  rung3-persistent / sonnet_error_pct / 1: 44.576
+  rung3-persistent / sonnet_error_pct / 2: 92.768
+  rung3-persistent / sonnet_error_pct / 3: 147.3856
+  rung3-persistent / sonnet_error_pct / 4: 189.152
+  rung3-persistent / sonnet_truth_inside_range: 3
+  rung3-persistent / sonnet_net_units / 0: 30000.0
+  rung3-persistent / sonnet_net_units / 1: 90000.0
+  rung3-persistent / axon_net_units / 0: 47240.0
+  rung3-persistent / axon_net_units / 1: 48052.0
+  rung3-persistent / sonnet_wrong_categories / 0: 2
+  rung3-persistent / sonnet_wrong_categories / 1: 2
+  rung3-persistent / sonnet_wrong_categories / 2: 4
+  rung3-persistent / sonnet_wrong_categories / 3: 5
+  rung3-persistent / sonnet_wrong_categories / 4: 6
+  rung3-persistent / categories: 20
+  rung3-persistent / axon_error_pct / 0: 51.7727
+  rung3-persistent / axon_error_pct / 1: 53.5301
+  rung3-persistent / axon_error_pct / 2: 54.3815
+  rung3-persistent / axon_spread_between_trainings_pct: 1.7026
+  rung3-persistent / axon_truth_inside_range: 0
+  rung3-persistent / axon_trainings: 3
+  rung3-persistent / axon_wrong_categories / 0: 2
+  rung3-persistent / axon_wrong_categories / 1: 2
+  rung3-persistent / axon_wrong_categories / 2: 2
+  rung3-persistent / axon_confidence_flag / 0: low
+  rung3-persistent-with-feeds / true_net_units: 31125.5
+  rung3-persistent-with-feeds / sonnet_runs: 3
+  rung3-persistent-with-feeds / sonnet_runs_with_a_figure: 3
+  rung3-persistent-with-feeds / sonnet_error_pct / 0: 54.2144
+  rung3-persistent-with-feeds / sonnet_error_pct / 1: 137.7472
+  rung3-persistent-with-feeds / sonnet_error_pct / 2: 157.024
+  rung3-persistent-with-feeds / sonnet_truth_inside_range: 1
+  rung3-persistent-with-feeds / sonnet_net_units / 0: 48000.0
+  rung3-persistent-with-feeds / sonnet_net_units / 1: 80000.0
+  rung3-persistent-with-feeds / axon_net_units / 0: 45671.0
+  rung3-persistent-with-feeds / axon_net_units / 1: 46291.0
+  rung3-persistent-with-feeds / sonnet_wrong_categories / 0: 4
+  rung3-persistent-with-feeds / sonnet_wrong_categories / 1: 4
+  rung3-persistent-with-feeds / sonnet_wrong_categories / 2: 4
+  rung3-persistent-with-feeds / sonnet_wrong_categories / 3: 4
+  rung3-persistent-with-feeds / sonnet_wrong_categories / 4: 4
+  rung3-persistent-with-feeds / categories: 20
+  rung3-persistent-with-feeds / axon_error_pct / 0: 46.7318
+  rung3-persistent-with-feeds / axon_error_pct / 1: 46.9502
+  rung3-persistent-with-feeds / axon_error_pct / 2: 48.7237
+  rung3-persistent-with-feeds / axon_spread_between_trainings_pct: 1.3508
+  rung3-persistent-with-feeds / axon_truth_inside_range: 0
+  rung3-persistent-with-feeds / axon_trainings: 3
+  rung3-persistent-with-feeds / axon_wrong_categories / 0: 2
+  rung3-persistent-with-feeds / axon_wrong_categories / 1: 2
+  rung3-persistent-with-feeds / axon_wrong_categories / 2: 2
+  rung3-persistent-with-feeds / axon_confidence_flag / 0: low
+
+== levels 2 and 3 (the 14 decisions)
+  u1 rung2 / axon: 1.5564
+  u1 rung2 / sonnet_runs / 0: 1.4295
+  u1 rung2 / sonnet_runs / 1: 2.9637
+  u1 rung2 / sonnet_runs / 2: 3.0477
+  u1 rung2 / sonnet_median: 2.9637
+  u1 rung2 / sonnet_min: 1.4295
+  u1 rung2 / sonnet_max: 3.0477
+  u1 rung2 / sonnet_no_usable_answer: 2
+  u1 rung2 / sonnet_runs_closer_than_axon: 1
+  u1 rung2 / axon_closer_than_median: True
+  u1 rung2 / axon_at_most_half_of_median: False
+  u1 rung3 / axon: 2.387
+  u1 rung3 / sonnet_runs / 0: 2.3268
+  u1 rung3 / sonnet_runs / 1: 2.6997
+  u1 rung3 / sonnet_runs / 2: 3.0674
+  u1 rung3 / sonnet_runs / 3: 4.4883
+  u1 rung3 / sonnet_runs / 4: 11.8412
+  u1 rung3 / sonnet_median: 3.0674
+  u1 rung3 / sonnet_min: 2.3268
+  u1 rung3 / sonnet_max: 11.8412
+  u1 rung3 / sonnet_no_usable_answer: 0
+  u1 rung3 / sonnet_runs_closer_than_axon: 1
+  u1 rung3 / axon_closer_than_median: True
+  u1 rung3 / axon_at_most_half_of_median: False
+  u2 rung2 / axon: 0.4134
+  u2 rung2 / sonnet_runs / 0: 0.7656
+  u2 rung2 / sonnet_runs / 1: 1.0
+  u2 rung2 / sonnet_runs / 2: 1.0
+  u2 rung2 / sonnet_runs / 3: 1.0
+  u2 rung2 / sonnet_runs / 4: 1.0
+  u2 rung2 / sonnet_median: 1.0
+  u2 rung2 / sonnet_min: 0.7656
+  u2 rung2 / sonnet_max: 1.0
+  u2 rung2 / sonnet_no_usable_answer: 0
+  u2 rung2 / sonnet_runs_closer_than_axon: 0
+  u2 rung2 / axon_closer_than_median: True
+  u2 rung2 / axon_at_most_half_of_median: True
+  u2 rung3 / axon: 0.535
+  u2 rung3 / sonnet_runs / 0: 1.0
+  u2 rung3 / sonnet_runs / 1: 1.0
+  u2 rung3 / sonnet_runs / 2: 1.0
+  u2 rung3 / sonnet_runs / 3: 1.0
+  u2 rung3 / sonnet_median: 1.0
+  u2 rung3 / sonnet_min: 1.0
+  u2 rung3 / sonnet_max: 1.0
+  u2 rung3 / sonnet_no_usable_answer: 1
+  u2 rung3 / sonnet_runs_closer_than_axon: 0
+  u2 rung3 / axon_closer_than_median: True
+  u2 rung3 / axon_at_most_half_of_median: False
+  u3 rung2 / axon: 2.0542
+  u3 rung2 / sonnet_runs / 0: 2.9505
+  u3 rung2 / sonnet_runs / 1: 3.4749
+  u3 rung2 / sonnet_runs / 2: 4.767
+  u3 rung2 / sonnet_runs / 3: 5.2461
+  u3 rung2 / sonnet_runs / 4: 6.2987
+  u3 rung2 / sonnet_median: 4.767
+  u3 rung2 / sonnet_min: 2.9505
+  u3 rung2 / sonnet_max: 6.2987
+  u3 rung2 / sonnet_no_usable_answer: 0
+  u3 rung2 / sonnet_runs_closer_than_axon: 0
+  u3 rung2 / axon_closer_than_median: True
+  u3 rung2 / axon_at_most_half_of_median: True
+  u3 rung3 / axon: 3.0687
+  u3 rung3 / sonnet_runs / 0: 13.1797
+  u3 rung3 / sonnet_runs / 1: 13.5688
+  u3 rung3 / sonnet_runs / 2: 17.187
+  u3 rung3 / sonnet_runs / 3: 17.3143
+  u3 rung3 / sonnet_runs / 4: 18.6524
+  u3 rung3 / sonnet_median: 17.187
+  u3 rung3 / sonnet_min: 13.1797
+  u3 rung3 / sonnet_max: 18.6524
+  u3 rung3 / sonnet_no_usable_answer: 0
+  u3 rung3 / sonnet_runs_closer_than_axon: 0
+  u3 rung3 / axon_closer_than_median: True
+  u3 rung3 / axon_at_most_half_of_median: True
+  u4 rung2 / axon: 2.4431
+  u4 rung2 / sonnet_runs / 0: 2.7671
+  u4 rung2 / sonnet_runs / 1: 4.152
+  u4 rung2 / sonnet_runs / 2: 4.311
+  u4 rung2 / sonnet_runs / 3: 5.1743
+  u4 rung2 / sonnet_runs / 4: 5.4353
+  u4 rung2 / sonnet_median: 4.311
+  u4 rung2 / sonnet_min: 2.7671
+  u4 rung2 / sonnet_max: 5.4353
+  u4 rung2 / sonnet_no_usable_answer: 0
+  u4 rung2 / sonnet_runs_closer_than_axon: 0
+  u4 rung2 / axon_closer_than_median: True
+  u4 rung2 / axon_at_most_half_of_median: False
+  u4 rung3 / axon: 8.1441
+  u4 rung3 / sonnet_runs / 0: 3.2163
+  u4 rung3 / sonnet_runs / 1: 22.0394
+  u4 rung3 / sonnet_runs / 2: 23.4154
+  u4 rung3 / sonnet_runs / 3: 23.9264
+  u4 rung3 / sonnet_runs / 4: 28.1895
+  u4 rung3 / sonnet_median: 23.4154
+  u4 rung3 / sonnet_min: 3.2163
+  u4 rung3 / sonnet_max: 28.1895
+  u4 rung3 / sonnet_no_usable_answer: 0
+  u4 rung3 / sonnet_runs_closer_than_axon: 1
+  u4 rung3 / axon_closer_than_median: True
+  u4 rung3 / axon_at_most_half_of_median: True
+  w1 whatif-rung2 / axon: 0.1442
+  w1 whatif-rung2 / sonnet_runs / 0: 2.18
+  w1 whatif-rung2 / sonnet_runs / 1: 2.78
+  w1 whatif-rung2 / sonnet_runs / 2: 3.58
+  w1 whatif-rung2 / sonnet_runs / 3: 12.52
+  w1 whatif-rung2 / sonnet_median: 3.18
+  w1 whatif-rung2 / sonnet_min: 2.18
+  w1 whatif-rung2 / sonnet_max: 12.52
+  w1 whatif-rung2 / sonnet_no_usable_answer: 1
+  w1 whatif-rung2 / sonnet_runs_closer_than_axon: 0
+  w1 whatif-rung2 / axon_closer_than_median: True
+  w1 whatif-rung2 / axon_at_most_half_of_median: True
+  w1 whatif-rung3 / axon: 1.389
+  w1 whatif-rung3 / sonnet_runs / 0: 4.08
+  w1 whatif-rung3 / sonnet_runs / 1: 4.68
+  w1 whatif-rung3 / sonnet_runs / 2: 5.18
+  w1 whatif-rung3 / sonnet_runs / 3: 5.38
+  w1 whatif-rung3 / sonnet_runs / 4: 5.48
+  w1 whatif-rung3 / sonnet_median: 5.18
+  w1 whatif-rung3 / sonnet_min: 4.08
+  w1 whatif-rung3 / sonnet_max: 5.48
+  w1 whatif-rung3 / sonnet_no_usable_answer: 0
+  w1 whatif-rung3 / sonnet_runs_closer_than_axon: 0
+  w1 whatif-rung3 / axon_closer_than_median: True
+  w1 whatif-rung3 / axon_at_most_half_of_median: True
+  w3 whatif-rung2 / axon: 2408.9567
+  w3 whatif-rung2 / sonnet_runs / 0: 91.225
+  w3 whatif-rung2 / sonnet_runs / 1: 3280.1
+  w3 whatif-rung2 / sonnet_runs / 2: 9834.85
+  w3 whatif-rung2 / sonnet_runs / 3: 11993.85
+  w3 whatif-rung2 / sonnet_runs / 4: 12965.85
+  w3 whatif-rung2 / sonnet_median: 9834.85
+  w3 whatif-rung2 / sonnet_min: 91.225
+  w3 whatif-rung2 / sonnet_max: 12965.85
+  w3 whatif-rung2 / sonnet_no_usable_answer: 0
+  w3 whatif-rung2 / sonnet_runs_closer_than_axon: 1
+  w3 whatif-rung2 / axon_closer_than_median: True
+  w3 whatif-rung2 / axon_at_most_half_of_median: True
+  w3 whatif-rung3 / axon: 2926.0416
+  w3 whatif-rung3 / sonnet_runs / 0: 0.0
+  w3 whatif-rung3 / sonnet_runs / 1: 565.0
+  w3 whatif-rung3 / sonnet_runs / 2: 761.125
+  w3 whatif-rung3 / sonnet_runs / 3: 5517.0
+  w3 whatif-rung3 / sonnet_runs / 4: 71049.875
+  w3 whatif-rung3 / sonnet_median: 761.125
+  w3 whatif-rung3 / sonnet_min: 0.0
+  w3 whatif-rung3 / sonnet_max: 71049.875
+  w3 whatif-rung3 / sonnet_no_usable_answer: 0
+  w3 whatif-rung3 / sonnet_runs_closer_than_axon: 3
+  w3 whatif-rung3 / axon_closer_than_median: False
+  w3 whatif-rung3 / axon_at_most_half_of_median: False
+  w4 whatif-rung2 / axon: 0.3655
+  w4 whatif-rung2 / sonnet_runs / 0: 0.0888
+  w4 whatif-rung2 / sonnet_runs / 1: 0.1725
+  w4 whatif-rung2 / sonnet_runs / 2: 0.2898
+  w4 whatif-rung2 / sonnet_runs / 3: 0.541
+  w4 whatif-rung2 / sonnet_runs / 4: 4.0251
+  w4 whatif-rung2 / sonnet_median: 0.2898
+  w4 whatif-rung2 / sonnet_min: 0.0888
+  w4 whatif-rung2 / sonnet_max: 4.0251
+  w4 whatif-rung2 / sonnet_no_usable_answer: 0
+  w4 whatif-rung2 / sonnet_runs_closer_than_axon: 3
+  w4 whatif-rung2 / axon_closer_than_median: False
+  w4 whatif-rung2 / axon_at_most_half_of_median: False
+  w4 whatif-rung3 / axon: 0.0169
+  w4 whatif-rung3 / sonnet_runs / 0: 1.9787
+  w4 whatif-rung3 / sonnet_runs / 1: 2.7234
+  w4 whatif-rung3 / sonnet_runs / 2: 2.7842
+  w4 whatif-rung3 / sonnet_runs / 3: 7.2067
+  w4 whatif-rung3 / sonnet_runs / 4: 7.9666
+  w4 whatif-rung3 / sonnet_median: 2.7842
+  w4 whatif-rung3 / sonnet_min: 1.9787
+  w4 whatif-rung3 / sonnet_max: 7.9666
+  w4 whatif-rung3 / sonnet_no_usable_answer: 0
+  w4 whatif-rung3 / sonnet_runs_closer_than_axon: 0
+  w4 whatif-rung3 / axon_closer_than_median: True
+  w4 whatif-rung3 / axon_at_most_half_of_median: True
+
+== summary of the 14 decisions
+  decisions: 14
+  axon_closer_than_sonnet_median: 12
+  axon_at_most_half_of_sonnet_median: 8
+  sonnet_median_closer / 0: w3 whatif-rung3
+  sonnet_median_closer / 1: w4 whatif-rung2
+  runs_axon_closer: 56
+  runs_sonnet_closer: 10
+  runs_sonnet_no_usable_answer: 4
+  runs_total: 70
+  runs_axon_closer_or_sonnet_no_answer: 60
+  runs_axon_closer_or_sonnet_no_answer_pct: 85.7143
+
+== single runs quoted
+  u1 rung3, Sonnet's worst run / rep: 2
+  u1 rung3, Sonnet's worst run / error_pct: 11.8412
+  u1 rung3, Sonnet's worst run / range_holds_pct: 16.0573
+  u1 rung3, Sonnet's worst run / implied_net_units: 161894.802
+  u1 rung3, Sonnet's worst run / true_net_units: 54287.501
+  u1 rung3, Sonnet's worst run / implied_net_over_true_pct: 198.2175
+  u1 rung3, axon / error_pct: 2.387
+  u1 rung3, axon / implied_net_units: 73479.22
+  u1 rung3, axon / implied_net_over_true_pct: 35.352
+  u1 rung3, axon / error_if_campaign_assumed_to_change_nothing_pct: 6.4189
+  w4 whatif-rung2 / true_units: 59.7
+  w4 whatif-rung2 / axon_units: 81.5209
+  w4 whatif-rung2 / axon_error_pct: 36.5509
+  w4 whatif-rung2 / axon_stated_range / 0: 40.7605
+  w4 whatif-rung2 / axon_stated_range / 1: 122.2814
+  w4 whatif-rung2 / axon_truth_inside_range: True
+  w4 whatif-rung2 / sonnet_units / 0: 65.0
+  w4 whatif-rung2 / sonnet_units / 1: 70.0
+  w4 whatif-rung2 / sonnet_units / 2: 77.0
+  w4 whatif-rung2 / sonnet_units / 3: 92.0
+  w4 whatif-rung2 / sonnet_units / 4: 300.0
+  w4 whatif-rung2 / sonnet_error_pct / 0: 8.8777
+  w4 whatif-rung2 / sonnet_error_pct / 1: 17.2529
+  w4 whatif-rung2 / sonnet_error_pct / 2: 28.9782
+  w4 whatif-rung2 / sonnet_error_pct / 3: 54.1039
+  w4 whatif-rung2 / sonnet_error_pct / 4: 402.5126
+  w4 whatif-rung2 / sonnet_truth_inside_range: 4
+  w3 whatif-rung2 / axon_true_change: 1604.775
+  w3 whatif-rung2 / axon_said: -804.1817
+  w3 whatif-rung2 / axon_sign_right: False
+  w3 whatif-rung2 / sonnet_true_change / 0: 1604.775
+  w3 whatif-rung2 / sonnet_true_change / 1: -162.85
+  w3 whatif-rung2 / sonnet_true_change / 2: 2213.15
+  w3 whatif-rung2 / sonnet_true_change / 3: 1474.9
+  w3 whatif-rung2 / sonnet_true_change / 4: -162.85
+  w3 whatif-rung2 / sonnet_said / 0: 1696.0
+  w3 whatif-rung2 / sonnet_said / 1: 11831.0
+  w3 whatif-rung2 / sonnet_said / 2: 12048.0
+  w3 whatif-rung2 / sonnet_said / 3: 4755.0
+  w3 whatif-rung2 / sonnet_said / 4: 12803.0
+  w3 whatif-rung2 / sonnet_sign_right: 3
+  w3 whatif-rung2 / sonnet_runs_whose_list_changes_nothing: 0
+  w3 whatif-rung2 / sonnet_categories_kept / 0: 11
+  w3 whatif-rung2 / sonnet_categories_kept / 1: 11
+  w3 whatif-rung2 / sonnet_categories_kept / 2: 9
+  w3 whatif-rung2 / sonnet_categories_kept / 3: 12
+  w3 whatif-rung2 / sonnet_categories_kept / 4: 11
+  w3 whatif-rung2 / axon_categories_kept: 11
+  w3 whatif-rung2 / planted_winners: 8
+  w3 whatif-rung2 / axon_winners_found: 8
+  w3 whatif-rung2 / sonnet_winners_found / 0: 8
+  w3 whatif-rung2 / sonnet_winners_found / 1: 8
+  w3 whatif-rung2 / sonnet_winners_found / 2: 8
+  w3 whatif-rung2 / sonnet_winners_found / 3: 8
+  w3 whatif-rung2 / sonnet_winners_found / 4: 8
+  w3 whatif-rung2 / axon_total_sales_error_pct: 0.8392
+  w3 whatif-rung2 / sonnet_total_sales_error_pct / 0: 1.643
+  w3 whatif-rung2 / sonnet_total_sales_error_pct / 1: 1.674
+  w3 whatif-rung2 / sonnet_total_sales_error_pct / 2: 2.7373
+  w3 whatif-rung2 / sonnet_total_sales_error_pct / 3: 4.0453
+  w3 whatif-rung2 / sonnet_total_sales_error_pct / 4: 4.6359
+  w3 whatif-rung2 / axon_list / precision: 0.7273
+  w3 whatif-rung2 / axon_list / recall: 1.0
+  w3 whatif-rung2 / axon_list / f1: 0.8421
+  w3 whatif-rung2 / sonnet_list_f1 / 0: 0.8
+  w3 whatif-rung2 / sonnet_list_f1 / 1: 0.8421
+  w3 whatif-rung2 / sonnet_list_f1 / 2: 0.8421
+  w3 whatif-rung2 / sonnet_list_f1 / 3: 0.8421
+  w3 whatif-rung2 / sonnet_list_f1 / 4: 0.9412
+  w3 whatif-rung2 / sonnet_list_f1_median: 0.8421
+  w3 whatif-rung2 / sonnet_list_precision / 0: 0.6667
+  w3 whatif-rung2 / sonnet_list_precision / 1: 0.7273
+  w3 whatif-rung2 / sonnet_list_precision / 2: 0.7273
+  w3 whatif-rung2 / sonnet_list_precision / 3: 0.7273
+  w3 whatif-rung2 / sonnet_list_precision / 4: 0.8889
+  w3 whatif-rung2 / sonnet_list_recall / 0: 1.0
+  w3 whatif-rung2 / sonnet_list_recall / 1: 1.0
+  w3 whatif-rung2 / sonnet_list_recall / 2: 1.0
+  w3 whatif-rung2 / sonnet_list_recall / 3: 1.0
+  w3 whatif-rung2 / sonnet_list_recall / 4: 1.0
+  w3 whatif-rung2 / sonnet_runs_with_higher_f1_than_axon: 1
+  w3 whatif-rung2 / axon_list_against_true_winners_units: -608.325
+  w3 whatif-rung2 / sonnet_list_against_true_winners_units / 0: -2375.95
+  w3 whatif-rung2 / sonnet_list_against_true_winners_units / 1: -2375.95
+  w3 whatif-rung2 / sonnet_list_against_true_winners_units / 2: -738.2
+  w3 whatif-rung2 / sonnet_list_against_true_winners_units / 3: -608.325
+  w3 whatif-rung2 / sonnet_list_against_true_winners_units / 4: 0.05
+  w4 whatif-rung3 / true_units: 65.8
+  w4 whatif-rung3 / axon_units: 66.9103
+  w4 whatif-rung3 / axon_error_pct: 1.6873
+  w4 whatif-rung3 / axon_stated_range / 0: 33.4551
+  w4 whatif-rung3 / axon_stated_range / 1: 100.3654
+  w4 whatif-rung3 / axon_truth_inside_range: True
+  w4 whatif-rung3 / sonnet_units / 0: 196.0
+  w4 whatif-rung3 / sonnet_units / 1: 245.0
+  w4 whatif-rung3 / sonnet_units / 2: 249.0
+  w4 whatif-rung3 / sonnet_units / 3: 540.0
+  w4 whatif-rung3 / sonnet_units / 4: 590.0
+  w4 whatif-rung3 / sonnet_error_pct / 0: 197.8723
+  w4 whatif-rung3 / sonnet_error_pct / 1: 272.3404
+  w4 whatif-rung3 / sonnet_error_pct / 2: 278.4195
+  w4 whatif-rung3 / sonnet_error_pct / 3: 720.6687
+  w4 whatif-rung3 / sonnet_error_pct / 4: 796.6565
+  w4 whatif-rung3 / sonnet_truth_inside_range: 0
+  w3 whatif-rung3 / axon_true_change: 2284.0
+  w3 whatif-rung3 / axon_said: -642.0416
+  w3 whatif-rung3 / axon_sign_right: False
+  w3 whatif-rung3 / sonnet_true_change / 0: -4573.875
+  w3 whatif-rung3 / sonnet_true_change / 1: 0.0
+  w3 whatif-rung3 / sonnet_true_change / 2: 0.0
+  w3 whatif-rung3 / sonnet_true_change / 3: -191.125
+  w3 whatif-rung3 / sonnet_true_change / 4: 0.0
+  w3 whatif-rung3 / sonnet_said / 0: 66476.0
+  w3 whatif-rung3 / sonnet_said / 1: 0.0
+  w3 whatif-rung3 / sonnet_said / 2: 5517.0
+  w3 whatif-rung3 / sonnet_said / 3: 570.0
+  w3 whatif-rung3 / sonnet_said / 4: -565.0
+  w3 whatif-rung3 / sonnet_sign_right: 1
+  w3 whatif-rung3 / sonnet_runs_whose_list_changes_nothing: 3
+  w3 whatif-rung3 / sonnet_categories_kept / 0: 5
+  w3 whatif-rung3 / sonnet_categories_kept / 1: 20
+  w3 whatif-rung3 / sonnet_categories_kept / 2: 19
+  w3 whatif-rung3 / sonnet_categories_kept / 3: 13
+  w3 whatif-rung3 / sonnet_categories_kept / 4: 19
+  w3 whatif-rung3 / axon_categories_kept: 12
+  w3 whatif-rung3 / planted_winners: 8
+  w3 whatif-rung3 / axon_winners_found: 8
+  w3 whatif-rung3 / sonnet_winners_found / 0: 2
+  w3 whatif-rung3 / sonnet_winners_found / 1: 8
+  w3 whatif-rung3 / sonnet_winners_found / 2: 8
+  w3 whatif-rung3 / sonnet_winners_found / 3: 7
+  w3 whatif-rung3 / sonnet_winners_found / 4: 8
+  w3 whatif-rung3 / axon_total_sales_error_pct: 4.4646
+  w3 whatif-rung3 / sonnet_total_sales_error_pct / 0: 4.5206
+  w3 whatif-rung3 / sonnet_total_sales_error_pct / 1: 7.3442
+  w3 whatif-rung3 / sonnet_total_sales_error_pct / 2: 9.201
+  w3 whatif-rung3 / sonnet_total_sales_error_pct / 3: 9.6036
+  w3 whatif-rung3 / sonnet_total_sales_error_pct / 4: 9.7271
+  w3 whatif-rung3 / axon_list / precision: 0.6667
+  w3 whatif-rung3 / axon_list / recall: 1.0
+  w3 whatif-rung3 / axon_list / f1: 0.8
+  w3 whatif-rung3 / sonnet_list_f1 / 0: 0.3077
+  w3 whatif-rung3 / sonnet_list_f1 / 1: 0.5714
+  w3 whatif-rung3 / sonnet_list_f1 / 2: 0.5926
+  w3 whatif-rung3 / sonnet_list_f1 / 3: 0.5926
+  w3 whatif-rung3 / sonnet_list_f1 / 4: 0.6667
+  w3 whatif-rung3 / sonnet_list_f1_median: 0.5926
+  w3 whatif-rung3 / sonnet_list_precision / 0: 0.4
+  w3 whatif-rung3 / sonnet_list_precision / 1: 0.4
+  w3 whatif-rung3 / sonnet_list_precision / 2: 0.4211
+  w3 whatif-rung3 / sonnet_list_precision / 3: 0.4211
+  w3 whatif-rung3 / sonnet_list_precision / 4: 0.5385
+  w3 whatif-rung3 / sonnet_list_recall / 0: 0.25
+  w3 whatif-rung3 / sonnet_list_recall / 1: 0.875
+  w3 whatif-rung3 / sonnet_list_recall / 2: 1.0
+  w3 whatif-rung3 / sonnet_list_recall / 3: 1.0
+  w3 whatif-rung3 / sonnet_list_recall / 4: 1.0
+  w3 whatif-rung3 / sonnet_runs_with_higher_f1_than_axon: 0
+  w3 whatif-rung3 / axon_list_against_true_winners_units: -860.0
+  w3 whatif-rung3 / sonnet_list_against_true_winners_units / 0: -7717.875
+  w3 whatif-rung3 / sonnet_list_against_true_winners_units / 1: -3335.125
+  w3 whatif-rung3 / sonnet_list_against_true_winners_units / 2: -3144.0
+  w3 whatif-rung3 / sonnet_list_against_true_winners_units / 3: -3144.0
+  w3 whatif-rung3 / sonnet_list_against_true_winners_units / 4: -3144.0
+  u2 rung2 / store_weeks: 16470
+  u2 rung2 / truly_hurt: 1689
+  u2 rung2 / axon_named: 2634
+  u2 rung2 / axon_named_and_hurt: 1268
+  u2 rung2 / sonnet_named / 0: 1903
+  u2 rung2 / sonnet_named / 1: 0
+  u2 rung2 / sonnet_named / 2: 0
+  u2 rung2 / sonnet_named / 3: 0
+  u2 rung2 / sonnet_named / 4: 1562
+  u2 rung2 / sonnet_named_and_hurt / 0: 0
+  u2 rung2 / sonnet_named_and_hurt / 1: 0
+  u2 rung2 / sonnet_named_and_hurt / 2: 0
+  u2 rung2 / sonnet_named_and_hurt / 3: 0
+  u2 rung2 / sonnet_named_and_hurt / 4: 381
+  u4 rung2 / stolen_share_true_pct: 42.2876
+  u4 rung2 / axon_stolen_share_pct: 46.9323
+  u4 rung2 / sonnet_stolen_share_pct / 0: 37.5032
+  u4 rung2 / sonnet_stolen_share_pct / 1: 38.7292
+  u4 rung2 / sonnet_stolen_share_pct / 2: 38.865
+  u4 rung2 / sonnet_stolen_share_pct / 3: 39.8935
+  u4 rung2 / sonnet_stolen_share_pct / 4: 40.9151
+  u3 rung2 / categories: 13
+  u3 rung2 / axon_wrong_class: 0
+  u3 rung2 / sonnet_wrong_class / 0: 0
+  u3 rung2 / sonnet_wrong_class / 1: 0
+  u3 rung2 / sonnet_wrong_class / 2: 1
+  u3 rung2 / sonnet_wrong_class / 3: 1
+  u3 rung2 / sonnet_wrong_class / 4: 1
+  u2 rung3 / store_weeks: 23055
+  u2 rung3 / truly_hurt: 2245
+  u2 rung3 / axon_named: 985
+  u2 rung3 / axon_named_and_hurt: 751
+  u2 rung3 / sonnet_named / 0: 0
+  u2 rung3 / sonnet_named / 1: 296
+  u2 rung3 / sonnet_named / 2: 0
+  u2 rung3 / sonnet_named / 3: 0
+  u2 rung3 / sonnet_named_and_hurt / 0: 0
+  u2 rung3 / sonnet_named_and_hurt / 1: 0
+  u2 rung3 / sonnet_named_and_hurt / 2: 0
+  u2 rung3 / sonnet_named_and_hurt / 3: 0
+  u4 rung3 / stolen_share_true_pct: 42.403
+  u4 rung3 / axon_stolen_share_pct: 26.6856
+  u4 rung3 / sonnet_stolen_share_pct / 0: 0
+  u4 rung3 / sonnet_stolen_share_pct / 1: 3.4188
+  u4 rung3 / sonnet_stolen_share_pct / 2: 4.9909
+  u4 rung3 / sonnet_stolen_share_pct / 3: 11.0007
+  u4 rung3 / sonnet_stolen_share_pct / 4: 39.0751
+  u3 rung3 / categories: 11
+  u3 rung3 / axon_wrong_class: 1
+  u3 rung3 / sonnet_wrong_class / 0: 2
+  u3 rung3 / sonnet_wrong_class / 1: 4
+  u3 rung3 / sonnet_wrong_class / 2: 4
+  u3 rung3 / sonnet_wrong_class / 3: 4
+  u3 rung3 / sonnet_wrong_class / 4: 5
+  w2 (not comparable), Sonnet's figure over the planted one / whatif-rung2 / 0: 3.5658
+  w2 (not comparable), Sonnet's figure over the planted one / whatif-rung2 / 1: 3.9377
+  w2 (not comparable), Sonnet's figure over the planted one / whatif-rung2 / 2: 3.9479
+  w2 (not comparable), Sonnet's figure over the planted one / whatif-rung2 / 3: 4.1007
+  w2 (not comparable), Sonnet's figure over the planted one / whatif-rung2 / 4: 4.1262
+  w2 (not comparable), Sonnet's figure over the planted one / whatif-rung3 / 0: 3.2188
+  w2 (not comparable), Sonnet's figure over the planted one / whatif-rung3 / 1: 3.2766
+  w2 (not comparable), Sonnet's figure over the planted one / whatif-rung3 / 2: 3.2766
+  w2 (not comparable), Sonnet's figure over the planted one / whatif-rung3 / 3: 3.3653
+  w2 (not comparable), Sonnet's figure over the planted one / whatif-rung3 / 4: 3.4071
+
+== hidden factors' combined pull, as axon estimated it from each file (1.00: none)
+  rung2: 1.0037
+  rung3: 1.0911
+  whatif-rung2: 0.9902
+  whatif-rung3: 1.1456

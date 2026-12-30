@@ -1,0 +1,927 @@
+{
+ "level 1 (seeing)": {
+  "Q1": {
+   "axon_wape": 36.56947153709616,
+   "axon_error": -9.061974522624528,
+   "axon_wape_low_volume": 52.646025655940335,
+   "axon_wape_10h_plus": 31.024726913190115,
+   "sonnet_runs": 10,
+   "sonnet_wape_min": 40.29645492144815,
+   "sonnet_wape_max": 49.22163607874624,
+   "sonnet_error_min": 9.00727656635687,
+   "sonnet_error_max": 21.28762974065466,
+   "sonnet_wape_low_volume_min": 60.47308346029941,
+   "sonnet_wape_low_volume_max": 69.07608156308167,
+   "sonnet_runs_closer_than_axon": 0,
+   "sonnet_seconds_median": 951.55,
+   "sonnet_list_cost_usd_median": 0.23303385000000001,
+   "axon_answer_seconds_once_trained": 35.5,
+   "axon_training_seconds": 1248.2,
+   "sonnet_error_no_warning": [
+    9.00727656635687,
+    17.182969855180264
+   ],
+   "sonnet_error_with_warning": [
+    14.401195074421057,
+    21.28762974065466
+   ],
+   "sonnet_chain_total_units": [
+    394515.92559999996,
+    438375.197
+   ],
+   "axon_chain_total_units": 312640.6892000001,
+   "times_faster_once_trained": 26.804225352112674
+  },
+  "Q2": {
+   "products_with_known_truth": 400,
+   "starved_products": 47,
+   "axon": {
+    "wrongly_cut": 3,
+    "missed": 3
+   },
+   "axon_starved_wrongly_cut": 1,
+   "axon_cut_total": 149,
+   "sonnet_runs_equal_data": 10,
+   "sonnet_wrongly_cut": [
+    3
+   ],
+   "sonnet_missed": [
+    3
+   ],
+   "sonnet_starved_wrongly_cut": [
+    1
+   ],
+   "sonnet_cut_total_range": [
+    140,
+    144
+   ],
+   "sonnet_products_cut_in_some_runs_not_all": 10,
+   "those_products": [
+    44,
+    110,
+    237,
+    330,
+    388,
+    445,
+    509,
+    733,
+    788,
+    816
+   ],
+   "no_stock_columns_cut_totals": [
+    24,
+    51,
+    128
+   ],
+   "no_stock_columns_starved_wrongly_cut": [
+    3,
+    8,
+    11
+   ],
+   "void_runs_before_isolation": 4,
+   "runs_in_those_two_conditions": 8
+  },
+  "Q3": {
+   "sonnet_wape_min": 28.418797346538494,
+   "sonnet_wape_max": 31.16212546662931,
+   "sonnet_wape_median": 29.818242959481694,
+   "sonnet_error_min": -4.275375379869606,
+   "sonnet_error_max": 5.35258106824299,
+   "true_units_on_scored_days": 234848.33071126416,
+   "sonnet_forecast_total_on_scored_days": [
+    224807.68300000002,
+    247418.77799999996
+   ],
+   "sonnet_minutes": [
+    12.266666666666667,
+    41.919999999999995
+   ],
+   "axon-forecast (fitted on raw sales)": {
+    "wape": 32.13633197780723,
+    "error": -12.955415112947232
+   },
+   "axon-forecast (fitted on recovered demand)": {
+    "wape": 30.005579188965005,
+    "error": -4.812725435626408
+   },
+   "lightgbm-baseline (fitted on raw sales)": {
+    "wape": 31.80632174725432,
+    "error": -18.268325190677505
+   },
+   "lightgbm-baseline (fitted on recovered demand)": {
+    "wape": 31.369950306392518,
+    "error": -17.545806733886483
+   }
+  }
+ },
+ "level 2 (campaign lift c1, c2)": {
+  "rung1": {
+   "true_net_units": 36376.2,
+   "sonnet_runs": 5,
+   "sonnet_runs_with_a_figure": 5,
+   "sonnet_error_pct": [
+    -0.9104854272848684,
+    11.611438248085303,
+    12.711058329347225,
+    19.583683837234254,
+    37.45251015774051
+   ],
+   "sonnet_truth_inside_range": 3,
+   "sonnet_net_units": [
+    36045.0,
+    50000.0
+   ],
+   "axon_net_units": [
+    33789.0,
+    34039.0
+   ],
+   "sonnet_wrong_categories": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "categories": 20,
+   "axon_error_pct": [
+    -7.112342685602114,
+    -6.941901573006515,
+    -6.42508013481341
+   ],
+   "axon_spread_between_trainings_pct": 0.7376154368158617,
+   "axon_truth_inside_range": 0,
+   "axon_trainings": 3,
+   "axon_wrong_categories": [
+    0,
+    0,
+    1
+   ],
+   "axon_confidence_flag": [
+    "not flagged"
+   ]
+  },
+  "rung2": {
+   "true_net_units": 23190.6,
+   "sonnet_runs": 5,
+   "sonnet_runs_with_a_figure": 5,
+   "sonnet_error_pct": [
+    -5.133976697455001,
+    9.958345191586249,
+    10.389554388416,
+    12.114391175735006,
+    33.674851017222494
+   ],
+   "sonnet_truth_inside_range": 5,
+   "sonnet_net_units": [
+    22000.0,
+    31000.0
+   ],
+   "axon_net_units": [
+    21815.0,
+    22162.0
+   ],
+   "sonnet_wrong_categories": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "categories": 20,
+   "axon_error_pct": [
+    -5.931713711590037,
+    -4.607901477322707,
+    -4.435417798590802
+   ],
+   "axon_spread_between_trainings_pct": 1.574910361730132,
+   "axon_truth_inside_range": 3,
+   "axon_trainings": 3,
+   "axon_wrong_categories": [
+    1,
+    1,
+    1
+   ],
+   "axon_confidence_flag": [
+    "not flagged"
+   ]
+  },
+  "rung3": {
+   "true_net_units": 37037.8,
+   "sonnet_runs": 5,
+   "sonnet_runs_with_a_figure": 5,
+   "sonnet_error_pct": [
+    -1260.9760838926718,
+    -59.50083428281378,
+    169.99443811457482,
+    210.49360383176102,
+    272.5923245981133
+   ],
+   "sonnet_truth_inside_range": 1,
+   "sonnet_net_units": [
+    -430000.0,
+    138000.0
+   ],
+   "axon_net_units": [
+    53748.0,
+    55200.0
+   ],
+   "sonnet_wrong_categories": [
+    8,
+    9,
+    10,
+    10,
+    10
+   ],
+   "categories": 20,
+   "axon_error_pct": [
+    45.11661059782168,
+    47.6437585385741,
+    49.0369298392453
+   ],
+   "axon_spread_between_trainings_pct": 2.662070988559695,
+   "axon_truth_inside_range": 0,
+   "axon_trainings": 3,
+   "axon_wrong_categories": [
+    1,
+    1,
+    1
+   ],
+   "axon_confidence_flag": [
+    "low"
+   ]
+  },
+  "rung3-persistent": {
+   "true_net_units": 31125.5,
+   "sonnet_runs": 5,
+   "sonnet_runs_with_a_figure": 5,
+   "sonnet_error_pct": [
+    -3.616006168575603,
+    44.575990747136586,
+    92.7679876628488,
+    147.3855841673226,
+    189.15198149427317
+   ],
+   "sonnet_truth_inside_range": 3,
+   "sonnet_net_units": [
+    30000.0,
+    90000.0
+   ],
+   "axon_net_units": [
+    47240.0,
+    48052.0
+   ],
+   "sonnet_wrong_categories": [
+    2,
+    2,
+    4,
+    5,
+    6
+   ],
+   "categories": 20,
+   "axon_error_pct": [
+    51.77266228654962,
+    53.53006377407592,
+    54.38145571958684
+   ],
+   "axon_spread_between_trainings_pct": 1.7025559306397164,
+   "axon_truth_inside_range": 0,
+   "axon_trainings": 3,
+   "axon_wrong_categories": [
+    2,
+    2,
+    2
+   ],
+   "axon_confidence_flag": [
+    "low"
+   ]
+  },
+  "rung3-persistent-with-feeds": {
+   "true_net_units": 31125.5,
+   "sonnet_runs": 3,
+   "sonnet_runs_with_a_figure": 3,
+   "sonnet_error_pct": [
+    54.21439013027902,
+    137.74718478418015,
+    157.02398355046506
+   ],
+   "sonnet_truth_inside_range": 1,
+   "sonnet_net_units": [
+    48000.0,
+    80000.0
+   ],
+   "axon_net_units": [
+    45671.0,
+    46291.0
+   ],
+   "sonnet_wrong_categories": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "categories": 20,
+   "axon_error_pct": [
+    46.73177940916611,
+    46.95024979518401,
+    48.723715281682225
+   ],
+   "axon_spread_between_trainings_pct": 1.3507527178451861,
+   "axon_truth_inside_range": 0,
+   "axon_trainings": 3,
+   "axon_wrong_categories": [
+    2,
+    2,
+    2
+   ],
+   "axon_confidence_flag": [
+    "low"
+   ]
+  }
+ },
+ "levels 2 and 3 (the 14 decisions)": {
+  "u1 rung2": {
+   "axon": 1.556447840823317,
+   "sonnet_runs": [
+    1.4295355239293364,
+    2.963712792734779,
+    3.0476693569475524
+   ],
+   "sonnet_median": 2.963712792734779,
+   "sonnet_min": 1.4295355239293364,
+   "sonnet_max": 3.0476693569475524,
+   "sonnet_no_usable_answer": 2,
+   "sonnet_runs_closer_than_axon": 1,
+   "axon_closer_than_median": true,
+   "axon_at_most_half_of_median": false
+  },
+  "u1 rung3": {
+   "axon": 2.3869504801480623,
+   "sonnet_runs": [
+    2.326844797215647,
+    2.6997467424249213,
+    3.0674158965103606,
+    4.488256981312984,
+    11.841167023672893
+   ],
+   "sonnet_median": 3.0674158965103606,
+   "sonnet_min": 2.326844797215647,
+   "sonnet_max": 11.841167023672893,
+   "sonnet_no_usable_answer": 0,
+   "sonnet_runs_closer_than_axon": 1,
+   "axon_closer_than_median": true,
+   "axon_at_most_half_of_median": false
+  },
+  "u2 rung2": {
+   "axon": 0.41337034466805467,
+   "sonnet_runs": [
+    0.7656105813595817,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sonnet_median": 1.0,
+   "sonnet_min": 0.7656105813595817,
+   "sonnet_max": 1.0,
+   "sonnet_no_usable_answer": 0,
+   "sonnet_runs_closer_than_axon": 0,
+   "axon_closer_than_median": true,
+   "axon_at_most_half_of_median": true
+  },
+  "u2 rung3": {
+   "axon": 0.534984520123839,
+   "sonnet_runs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sonnet_median": 1.0,
+   "sonnet_min": 1.0,
+   "sonnet_max": 1.0,
+   "sonnet_no_usable_answer": 1,
+   "sonnet_runs_closer_than_axon": 0,
+   "axon_closer_than_median": true,
+   "axon_at_most_half_of_median": false
+  },
+  "u3 rung2": {
+   "axon": 2.054166033985969,
+   "sonnet_runs": [
+    2.950491275031452,
+    3.4749136152263818,
+    4.7670367745473685,
+    5.246104649747033,
+    6.298658055388253
+   ],
+   "sonnet_median": 4.7670367745473685,
+   "sonnet_min": 2.950491275031452,
+   "sonnet_max": 6.298658055388253,
+   "sonnet_no_usable_answer": 0,
+   "sonnet_runs_closer_than_axon": 0,
+   "axon_closer_than_median": true,
+   "axon_at_most_half_of_median": true
+  },
+  "u3 rung3": {
+   "axon": 3.0687024818576556,
+   "sonnet_runs": [
+    13.1796687954297,
+    13.56881055224183,
+    17.186992370423653,
+    17.314265097696378,
+    18.652396068156975
+   ],
+   "sonnet_median": 17.186992370423653,
+   "sonnet_min": 13.1796687954297,
+   "sonnet_max": 18.652396068156975,
+   "sonnet_no_usable_answer": 0,
+   "sonnet_runs_closer_than_axon": 0,
+   "axon_closer_than_median": true,
+   "axon_at_most_half_of_median": true
+  },
+  "u4 rung2": {
+   "axon": 2.443115520659875,
+   "sonnet_runs": [
+    2.7670956223581458,
+    4.152017336896955,
+    4.311037684389915,
+    5.174271551413323,
+    5.435277161905325
+   ],
+   "sonnet_median": 4.311037684389915,
+   "sonnet_min": 2.7670956223581458,
+   "sonnet_max": 5.435277161905325,
+   "sonnet_no_usable_answer": 0,
+   "sonnet_runs_closer_than_axon": 0,
+   "axon_closer_than_median": true,
+   "axon_at_most_half_of_median": false
+  },
+  "u4 rung3": {
+   "axon": 8.144069490223874,
+   "sonnet_runs": [
+    3.2162733410942805,
+    22.039412903597402,
+    23.415392991889323,
+    23.926390719586852,
+    28.189489487582247
+   ],
+   "sonnet_median": 23.415392991889323,
+   "sonnet_min": 3.2162733410942805,
+   "sonnet_max": 28.189489487582247,
+   "sonnet_no_usable_answer": 0,
+   "sonnet_runs_closer_than_axon": 1,
+   "axon_closer_than_median": true,
+   "axon_at_most_half_of_median": true
+  },
+  "w1 whatif-rung2": {
+   "axon": 0.14415627485192317,
+   "sonnet_runs": [
+    2.180000000000007,
+    2.780000000000001,
+    3.5799999999999983,
+    12.519999999999996
+   ],
+   "sonnet_median": 3.1799999999999997,
+   "sonnet_min": 2.180000000000007,
+   "sonnet_max": 12.519999999999996,
+   "sonnet_no_usable_answer": 1,
+   "sonnet_runs_closer_than_axon": 0,
+   "axon_closer_than_median": true,
+   "axon_at_most_half_of_median": true
+  },
+  "w1 whatif-rung3": {
+   "axon": 1.3890244357754824,
+   "sonnet_runs": [
+    4.079999999999998,
+    4.679999999999993,
+    5.179999999999993,
+    5.3799999999999955,
+    5.480000000000004
+   ],
+   "sonnet_median": 5.179999999999993,
+   "sonnet_min": 4.079999999999998,
+   "sonnet_max": 5.480000000000004,
+   "sonnet_no_usable_answer": 0,
+   "sonnet_runs_closer_than_axon": 0,
+   "axon_closer_than_median": true,
+   "axon_at_most_half_of_median": true
+  },
+  "w3 whatif-rung2": {
+   "axon": 2408.9566860518407,
+   "sonnet_runs": [
+    91.22500000009313,
+    3280.100000000093,
+    9834.850000000093,
+    11993.850000000093,
+    12965.850000000093
+   ],
+   "sonnet_median": 9834.850000000093,
+   "sonnet_min": 91.22500000009313,
+   "sonnet_max": 12965.850000000093,
+   "sonnet_no_usable_answer": 0,
+   "sonnet_runs_closer_than_axon": 1,
+   "axon_closer_than_median": true,
+   "axon_at_most_half_of_median": true
+  },
+  "w3 whatif-rung3": {
+   "axon": 2926.041624029879,
+   "sonnet_runs": [
+    0.0,
+    565.0,
+    761.125,
+    5517.0,
+    71049.875
+   ],
+   "sonnet_median": 761.125,
+   "sonnet_min": 0.0,
+   "sonnet_max": 71049.875,
+   "sonnet_no_usable_answer": 0,
+   "sonnet_runs_closer_than_axon": 3,
+   "axon_closer_than_median": false,
+   "axon_at_most_half_of_median": false
+  },
+  "w4 whatif-rung2": {
+   "axon": 0.3655092597450589,
+   "sonnet_runs": [
+    0.08877721943048567,
+    0.17252931323283072,
+    0.2897822445561138,
+    0.5410385259631489,
+    4.025125628140703
+   ],
+   "sonnet_median": 0.2897822445561138,
+   "sonnet_min": 0.08877721943048567,
+   "sonnet_max": 4.025125628140703,
+   "sonnet_no_usable_answer": 0,
+   "sonnet_runs_closer_than_axon": 3,
+   "axon_closer_than_median": false,
+   "axon_at_most_half_of_median": false
+  },
+  "w4 whatif-rung3": {
+   "axon": 0.016873214937527248,
+   "sonnet_runs": [
+    1.9787234042553195,
+    2.7234042553191493,
+    2.78419452887538,
+    7.206686930091186,
+    7.966565349544073
+   ],
+   "sonnet_median": 2.78419452887538,
+   "sonnet_min": 1.9787234042553195,
+   "sonnet_max": 7.966565349544073,
+   "sonnet_no_usable_answer": 0,
+   "sonnet_runs_closer_than_axon": 0,
+   "axon_closer_than_median": true,
+   "axon_at_most_half_of_median": true
+  }
+ },
+ "summary of the 14 decisions": {
+  "decisions": 14,
+  "axon_closer_than_sonnet_median": 12,
+  "axon_at_most_half_of_sonnet_median": 8,
+  "sonnet_median_closer": [
+   "w3 whatif-rung3",
+   "w4 whatif-rung2"
+  ],
+  "runs_axon_closer": 56,
+  "runs_sonnet_closer": 10,
+  "runs_sonnet_no_usable_answer": 4,
+  "runs_total": 70,
+  "runs_axon_closer_or_sonnet_no_answer": 60,
+  "runs_axon_closer_or_sonnet_no_answer_pct": 85.71428571428571
+ },
+ "single runs quoted": {
+  "u1 rung3, Sonnet's worst run": {
+   "rep": 2,
+   "error_pct": 11.841167023672893,
+   "range_holds_pct": 16.05725439167209,
+   "implied_net_units": 161894.80200000003,
+   "true_net_units": 54287.50097363442,
+   "implied_net_over_true_pct": 198.21745170886902
+  },
+  "u1 rung3, axon": {
+   "error_pct": 2.3869504801480623,
+   "implied_net_units": 73479.22,
+   "implied_net_over_true_pct": 35.352003098625474,
+   "error_if_campaign_assumed_to_change_nothing_pct": 6.418858334074584
+  },
+  "w4 whatif-rung2": {
+   "true_units": 59.7,
+   "axon_units": 81.52090280678001,
+   "axon_error_pct": 36.55092597450589,
+   "axon_stated_range": [
+    40.76045140339001,
+    122.28135421017002
+   ],
+   "axon_truth_inside_range": true,
+   "sonnet_units": [
+    65.0,
+    70.0,
+    77.0,
+    92.0,
+    300.0
+   ],
+   "sonnet_error_pct": [
+    8.877721943048567,
+    17.25293132328307,
+    28.97822445561138,
+    54.103852596314894,
+    402.5125628140703
+   ],
+   "sonnet_truth_inside_range": 4
+  },
+  "w3 whatif-rung2": {
+   "axon_true_change": 1604.7749999999069,
+   "axon_said": -804.1816860519339,
+   "axon_sign_right": false,
+   "sonnet_true_change": [
+    1604.7749999999069,
+    -162.85000000009313,
+    2213.149999999907,
+    1474.8999999999069,
+    -162.85000000009313
+   ],
+   "sonnet_said": [
+    1696.0,
+    11831.0,
+    12048.0,
+    4755.0,
+    12803.0
+   ],
+   "sonnet_sign_right": 3,
+   "sonnet_runs_whose_list_changes_nothing": 0,
+   "sonnet_categories_kept": [
+    11,
+    11,
+    9,
+    12,
+    11
+   ],
+   "axon_categories_kept": 11,
+   "planted_winners": 8,
+   "axon_winners_found": 8,
+   "sonnet_winners_found": [
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "axon_total_sales_error_pct": 0.8392333383963058,
+   "sonnet_total_sales_error_pct": [
+    1.6429564374367933,
+    1.6739982313127122,
+    2.737250764653343,
+    4.045287775148121,
+    4.635929780559911
+   ],
+   "axon_list": {
+    "precision": 0.7272727272727273,
+    "recall": 1.0,
+    "f1": 0.8421052631578948
+   },
+   "sonnet_list_f1": [
+    0.8,
+    0.8421052631578948,
+    0.8421052631578948,
+    0.8421052631578948,
+    0.9411764705882353
+   ],
+   "sonnet_list_f1_median": 0.8421052631578948,
+   "sonnet_list_precision": [
+    0.6666666666666666,
+    0.7272727272727273,
+    0.7272727272727273,
+    0.7272727272727273,
+    0.8888888888888888
+   ],
+   "sonnet_list_recall": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sonnet_runs_with_higher_f1_than_axon": 1,
+   "axon_list_against_true_winners_units": -608.3249999999534,
+   "sonnet_list_against_true_winners_units": [
+    -2375.9499999999534,
+    -2375.9499999999534,
+    -738.1999999999534,
+    -608.3249999999534,
+    0.05000000004656613
+   ]
+  },
+  "w4 whatif-rung3": {
+   "true_units": 65.8,
+   "axon_units": 66.91025754288928,
+   "axon_error_pct": 1.6873214937527248,
+   "axon_stated_range": [
+    33.45512877144464,
+    100.36538631433393
+   ],
+   "axon_truth_inside_range": true,
+   "sonnet_units": [
+    196.0,
+    245.0,
+    249.0,
+    540.0,
+    590.0
+   ],
+   "sonnet_error_pct": [
+    197.87234042553195,
+    272.34042553191495,
+    278.419452887538,
+    720.6686930091186,
+    796.6565349544073
+   ],
+   "sonnet_truth_inside_range": 0
+  },
+  "w3 whatif-rung3": {
+   "axon_true_change": 2284.0,
+   "axon_said": -642.0416240298789,
+   "axon_sign_right": false,
+   "sonnet_true_change": [
+    -4573.875,
+    0.0,
+    0.0,
+    -191.125,
+    0.0
+   ],
+   "sonnet_said": [
+    66476.0,
+    0.0,
+    5517.0,
+    570.0,
+    -565.0
+   ],
+   "sonnet_sign_right": 1,
+   "sonnet_runs_whose_list_changes_nothing": 3,
+   "sonnet_categories_kept": [
+    5,
+    20,
+    19,
+    13,
+    19
+   ],
+   "axon_categories_kept": 12,
+   "planted_winners": 8,
+   "axon_winners_found": 8,
+   "sonnet_winners_found": [
+    2,
+    8,
+    8,
+    7,
+    8
+   ],
+   "axon_total_sales_error_pct": 4.464586592456099,
+   "sonnet_total_sales_error_pct": [
+    4.52058164822482,
+    7.344158291164282,
+    9.201021662104791,
+    9.603595706859558,
+    9.727125942298764
+   ],
+   "axon_list": {
+    "precision": 0.6666666666666666,
+    "recall": 1.0,
+    "f1": 0.8
+   },
+   "sonnet_list_f1": [
+    0.3076923076923077,
+    0.5714285714285715,
+    0.5925925925925926,
+    0.5925925925925926,
+    0.6666666666666667
+   ],
+   "sonnet_list_f1_median": 0.5925925925925926,
+   "sonnet_list_precision": [
+    0.4,
+    0.4,
+    0.42105263157894735,
+    0.42105263157894735,
+    0.5384615384615384
+   ],
+   "sonnet_list_recall": [
+    0.25,
+    0.875,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "sonnet_runs_with_higher_f1_than_axon": 0,
+   "axon_list_against_true_winners_units": -860.0,
+   "sonnet_list_against_true_winners_units": [
+    -7717.875,
+    -3335.125,
+    -3144.0,
+    -3144.0,
+    -3144.0
+   ]
+  },
+  "u2 rung2": {
+   "store_weeks": 16470,
+   "truly_hurt": 1689,
+   "axon_named": 2634,
+   "axon_named_and_hurt": 1268,
+   "sonnet_named": [
+    1903,
+    0,
+    0,
+    0,
+    1562
+   ],
+   "sonnet_named_and_hurt": [
+    0,
+    0,
+    0,
+    0,
+    381
+   ]
+  },
+  "u4 rung2": {
+   "stolen_share_true_pct": 42.28761120619253,
+   "axon_stolen_share_pct": 46.93226543634644,
+   "sonnet_stolen_share_pct": [
+    37.5031510891647,
+    38.72924417678823,
+    38.86501283633321,
+    39.89345032905046,
+    40.91513819752754
+   ]
+  },
+  "u3 rung2": {
+   "categories": 13,
+   "axon_wrong_class": 0,
+   "sonnet_wrong_class": [
+    0,
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  "u2 rung3": {
+   "store_weeks": 23055,
+   "truly_hurt": 2245,
+   "axon_named": 985,
+   "axon_named_and_hurt": 751,
+   "sonnet_named": [
+    0,
+    296,
+    0,
+    0
+   ],
+   "sonnet_named_and_hurt": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "u4 rung3": {
+   "stolen_share_true_pct": 42.40296697642826,
+   "axon_stolen_share_pct": 26.68561488195286,
+   "sonnet_stolen_share_pct": [
+    0,
+    3.418803418803419,
+    4.990871329596824,
+    11.000662690523527,
+    39.07511817301669
+   ]
+  },
+  "u3 rung3": {
+   "categories": 11,
+   "axon_wrong_class": 1,
+   "sonnet_wrong_class": [
+    2,
+    4,
+    4,
+    4,
+    5
+   ]
+  },
+  "w2 (not comparable), Sonnet's figure over the planted one": {
+   "whatif-rung2": [
+    3.56582513193553,
+    3.937689752837378,
+    3.9478778246429083,
+    4.10069890172586,
+    4.126169081239684
+   ],
+   "whatif-rung3": [
+    3.2187931260456257,
+    3.2766157570524332,
+    3.2766157570524332,
+    3.365277124596205,
+    3.4071021610244627
+   ]
+  }
+ },
+ "hidden factors' combined pull, as axon estimated it from each file (1.00: none)": {
+  "rung2": 1.0037,
+  "rung3": 1.0911,
+  "whatif-rung2": 0.9902,
+  "whatif-rung3": 1.1456
+ }
+}

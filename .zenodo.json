@@ -7,5 +7,5 @@
   ],
   "license": "cc-by-4.0",
   "access_right": "open",
-  "keywords": ["time series forecasting", "benchmark", "retail", "causal AI"]
+  "keywords": ["time series forecasting", "benchmark", "retail", "causal AI", "LLM", "causal reasoning"]
 }

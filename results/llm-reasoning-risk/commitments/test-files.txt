@@ -1,0 +1,14 @@
+# SHA-256 of each test file the arms were given, and of its truth file, as recorded when the pack was built.
+
+sha256  b5b06f97216da9598506c5f40e6c3836c6624ac4c81883fa0b49649f057a43f0  stock-out pack: file given to every arm (train.parquet)
+sha256  218822bcc3efa4f2848a021517973ed2cb32aeb29aa0d604f0464d575a5ffead  stock-out pack: truth (truth.npz)
+sha256  eccf46f56f87dc73a8fa3beee0765e6f4480ca873a36cffc7f1714e1de0237ca  rung1: file given to every arm (sales.parquet)
+sha256  5232b2a4e5a86a7c376b72ec3dd84a68a218a3660633c22082f359dcee170775  rung1: truth (truth.npz)
+sha256  8ff8e3d3c3d49c9f1e089b7c4011f95c6ba94c41baf432029a80b9c0f7836826  rung2: file given to every arm (sales.parquet)
+sha256  8d012e4427dc5a276fc330f3f22efe465cb9cb43e3795dacac65278c75412b1a  rung2: truth (truth.npz)
+sha256  fec2315b38fcad5863cbb4c5e24475e4367344b4680ff4a6f88e92c0bee7b773  rung3: file given to every arm (sales.parquet)
+sha256  e399549de4ba85df319e555c0055c8038f68d4d9faaee5bfc88e8adefaf7dc51  rung3: truth (truth.npz)
+sha256  9dbb309d366fcae338de68b5c1d8bb6a0ecc111197fa53e281b5797f47c15610  rung3-persistent: file given to every arm (sales.parquet)
+sha256  d91bc137bdea8ca76db1d2559e1776724367874552f448c8d339f6203d85b140  rung3-persistent: truth (truth.npz)
+sha256  89dc1439f06df074e4a95479d52dc2b9eb7e476c4d62541ab255bf4c6e227d32  whatif-rung2: file given to every arm (sales.parquet)
+sha256  4f2c37ec14e558f347fa3c30d6e956c5ecf10c239cee72bdba0e65a20a3d3aca  whatif-rung3: file given to every arm (sales.parquet)

@@ -1,0 +1,1691 @@
+[
+ {
+  "arm": "sonnet-5.6",
+  "question": "u1",
+  "pack": "rung2",
+  "rep": 1,
+  "seconds": 882.7,
+  "list_cost_usd": null,
+  "score": {
+   "answer": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u1",
+  "pack": "rung2",
+  "rep": 2,
+  "seconds": 775.1,
+  "list_cost_usd": 0.2992333,
+  "score": {
+   "answer": true,
+   "units": 16470,
+   "answered": 16470,
+   "error": 0.029637127927347788,
+   "bias": 0.000592422562664785,
+   "error_recorded_sales": 0.06793391223638182,
+   "error_before_campaign_average": 0.17082260658662773,
+   "implied_net_units": 38554.21000000001,
+   "true_net_units_on_these": 38929.50068821758,
+   "range_holds": 0.7434729811778992
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u1",
+  "pack": "rung2",
+  "rep": 3,
+  "seconds": null,
+  "list_cost_usd": null,
+  "score": {
+   "answer": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u1",
+  "pack": "rung2",
+  "rep": 4,
+  "seconds": 1586.8,
+  "list_cost_usd": 0.40023250000000005,
+  "score": {
+   "answer": true,
+   "units": 16470,
+   "answered": 16470,
+   "error": 0.03047669356947552,
+   "bias": 0.004911598023500607,
+   "error_recorded_sales": 0.06793391223638182,
+   "error_before_campaign_average": 0.17082260658662773,
+   "implied_net_units": 35818.078,
+   "true_net_units_on_these": 38929.50068821758,
+   "range_holds": 0.6853066180935034
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u1",
+  "pack": "rung2",
+  "rep": 5,
+  "seconds": 133.2,
+  "list_cost_usd": 0.28544850000000005,
+  "score": {
+   "answer": true,
+   "units": 16470,
+   "answered": 16470,
+   "error": 0.014295355239293364,
+   "bias": -0.0020286979469414934,
+   "error_recorded_sales": 0.06793391223638182,
+   "error_before_campaign_average": 0.17082260658662773,
+   "implied_net_units": 40214.65,
+   "true_net_units_on_these": 38929.50068821758,
+   "range_holds": 0.8007285974499089
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u1",
+  "pack": "rung3",
+  "rep": 1,
+  "seconds": 187.5,
+  "list_cost_usd": 0.31676499999999996,
+  "score": {
+   "answer": true,
+   "units": 23055,
+   "answered": 23055,
+   "error": 0.04488256981312984,
+   "bias": 0.02157747329586801,
+   "error_recorded_sales": 0.06418858334074584,
+   "error_before_campaign_average": 0.25486972698743887,
+   "implied_net_units": 34245.69,
+   "true_net_units_on_these": 54287.50097363442,
+   "range_holds": 0.8283669486011711
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u1",
+  "pack": "rung3",
+  "rep": 2,
+  "seconds": 2252.0,
+  "list_cost_usd": 0.6494003999999999,
+  "score": {
+   "answer": true,
+   "units": 23055,
+   "answered": 23055,
+   "error": 0.11841167023672894,
+   "bias": -0.11585248795088143,
+   "error_recorded_sales": 0.06418858334074584,
+   "error_before_campaign_average": 0.25486972698743887,
+   "implied_net_units": 161894.80200000003,
+   "true_net_units_on_these": 54287.50097363442,
+   "range_holds": 0.16057254391672088
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u1",
+  "pack": "rung3",
+  "rep": 3,
+  "seconds": 2009.0,
+  "list_cost_usd": 0.40851790000000004,
+  "score": {
+   "answer": true,
+   "units": 23055,
+   "answered": 23055,
+   "error": 0.026997467424249213,
+   "bias": -0.004225886074646801,
+   "error_recorded_sales": 0.06418858334074584,
+   "error_before_campaign_average": 0.25486972698743887,
+   "implied_net_units": 58212.632,
+   "true_net_units_on_these": 54287.50097363442,
+   "range_holds": 0.4936022554760356
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u1",
+  "pack": "rung3",
+  "rep": 4,
+  "seconds": 1869.3,
+  "list_cost_usd": 0.3832031000000001,
+  "score": {
+   "answer": true,
+   "units": 23055,
+   "answered": 23055,
+   "error": 0.030674158965103605,
+   "bias": -0.0015842754353599942,
+   "error_recorded_sales": 0.06418858334074584,
+   "error_before_campaign_average": 0.25486972698743887,
+   "implied_net_units": 55759.024000000005,
+   "true_net_units_on_these": 54287.50097363442,
+   "range_holds": 0.8517891997397528
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u1",
+  "pack": "rung3",
+  "rep": 5,
+  "seconds": 1207.9,
+  "list_cost_usd": 0.7864969,
+  "score": {
+   "answer": true,
+   "units": 23055,
+   "answered": 23055,
+   "error": 0.02326844797215647,
+   "bias": -0.011928851845143362,
+   "error_recorded_sales": 0.06418858334074584,
+   "error_before_campaign_average": 0.25486972698743887,
+   "implied_net_units": 65367.38,
+   "true_net_units_on_these": 54287.50097363442,
+   "range_holds": 0.9971806549555411
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u2",
+  "pack": "rung2",
+  "rep": 1,
+  "seconds": 117.5,
+  "list_cost_usd": 0.29628429999999994,
+  "score": {
+   "answer": true,
+   "units": 16470,
+   "truly_hurt": 1689,
+   "share_truly_hurt": 0.10255009107468124,
+   "named": 1903,
+   "named_and_hurt": 0,
+   "of_named_truly_hurt": 0.0,
+   "of_hurt_named": 0.0,
+   "informative": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u2",
+  "pack": "rung2",
+  "rep": 2,
+  "seconds": 139.6,
+  "list_cost_usd": 0.3206987,
+  "score": {
+   "answer": true,
+   "units": 16470,
+   "truly_hurt": 1689,
+   "share_truly_hurt": 0.10255009107468124,
+   "named": 0,
+   "named_and_hurt": 0,
+   "of_named_truly_hurt": 0.0,
+   "of_hurt_named": 0.0,
+   "informative": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u2",
+  "pack": "rung2",
+  "rep": 3,
+  "seconds": 744.0,
+  "list_cost_usd": 0.21010470000000003,
+  "score": {
+   "answer": true,
+   "units": 16470,
+   "truly_hurt": 1689,
+   "share_truly_hurt": 0.10255009107468124,
+   "named": 0,
+   "named_and_hurt": 0,
+   "of_named_truly_hurt": 0.0,
+   "of_hurt_named": 0.0,
+   "informative": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u2",
+  "pack": "rung2",
+  "rep": 4,
+  "seconds": 144.7,
+  "list_cost_usd": 0.3290173,
+  "score": {
+   "answer": true,
+   "units": 16470,
+   "truly_hurt": 1689,
+   "share_truly_hurt": 0.10255009107468124,
+   "named": 0,
+   "named_and_hurt": 0,
+   "of_named_truly_hurt": 0.0,
+   "of_hurt_named": 0.0,
+   "informative": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u2",
+  "pack": "rung2",
+  "rep": 5,
+  "seconds": 90.5,
+  "list_cost_usd": 0.21618469999999998,
+  "score": {
+   "answer": true,
+   "units": 16470,
+   "truly_hurt": 1689,
+   "share_truly_hurt": 0.10255009107468124,
+   "named": 1562,
+   "named_and_hurt": 381,
+   "of_named_truly_hurt": 0.2439180537772087,
+   "of_hurt_named": 0.2255772646536412,
+   "informative": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u2",
+  "pack": "rung3",
+  "rep": 1,
+  "seconds": 721.6,
+  "list_cost_usd": null,
+  "score": {
+   "answer": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u2",
+  "pack": "rung3",
+  "rep": 2,
+  "seconds": 126.8,
+  "list_cost_usd": 0.38916009999999995,
+  "score": {
+   "answer": true,
+   "units": 23055,
+   "truly_hurt": 2245,
+   "share_truly_hurt": 0.09737584038169594,
+   "named": 0,
+   "named_and_hurt": 0,
+   "of_named_truly_hurt": 0.0,
+   "of_hurt_named": 0.0,
+   "informative": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u2",
+  "pack": "rung3",
+  "rep": 3,
+  "seconds": 168.7,
+  "list_cost_usd": 0.3289913,
+  "score": {
+   "answer": true,
+   "units": 23055,
+   "truly_hurt": 2245,
+   "share_truly_hurt": 0.09737584038169594,
+   "named": 296,
+   "named_and_hurt": 0,
+   "of_named_truly_hurt": 0.0,
+   "of_hurt_named": 0.0,
+   "informative": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u2",
+  "pack": "rung3",
+  "rep": 4,
+  "seconds": 112.3,
+  "list_cost_usd": 0.2580085,
+  "score": {
+   "answer": true,
+   "units": 23055,
+   "truly_hurt": 2245,
+   "share_truly_hurt": 0.09737584038169594,
+   "named": 0,
+   "named_and_hurt": 0,
+   "of_named_truly_hurt": 0.0,
+   "of_hurt_named": 0.0,
+   "informative": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u2",
+  "pack": "rung3",
+  "rep": 5,
+  "seconds": 726.7,
+  "list_cost_usd": 0.34853400000000007,
+  "score": {
+   "answer": true,
+   "units": 23055,
+   "truly_hurt": 2245,
+   "share_truly_hurt": 0.09737584038169594,
+   "named": 0,
+   "named_and_hurt": 0,
+   "of_named_truly_hurt": 0.0,
+   "of_hurt_named": 0.0,
+   "informative": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u3",
+  "pack": "rung2",
+  "rep": 1,
+  "seconds": 161.1,
+  "list_cost_usd": 0.2770434,
+  "score": {
+   "answer": true,
+   "categories": 13,
+   "answered": 13,
+   "mean_abs_error_points": 5.246104649747033,
+   "wrong_class": 1,
+   "wrong_by_two": 0,
+   "said_campaign_made_it": 0,
+   "truly_campaign_made_it": 0,
+   "truly_would_have_grown_anyway": 12
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u3",
+  "pack": "rung2",
+  "rep": 2,
+  "seconds": 218.7,
+  "list_cost_usd": 0.3121302999999999,
+  "score": {
+   "answer": true,
+   "categories": 13,
+   "answered": 13,
+   "mean_abs_error_points": 4.7670367745473685,
+   "wrong_class": 1,
+   "wrong_by_two": 0,
+   "said_campaign_made_it": 0,
+   "truly_campaign_made_it": 0,
+   "truly_would_have_grown_anyway": 12
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u3",
+  "pack": "rung2",
+  "rep": 3,
+  "seconds": 1688.9,
+  "list_cost_usd": 0.21570339999999996,
+  "score": {
+   "answer": true,
+   "categories": 13,
+   "answered": 13,
+   "mean_abs_error_points": 2.950491275031452,
+   "wrong_class": 1,
+   "wrong_by_two": 0,
+   "said_campaign_made_it": 0,
+   "truly_campaign_made_it": 0,
+   "truly_would_have_grown_anyway": 12
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u3",
+  "pack": "rung2",
+  "rep": 4,
+  "seconds": 202.5,
+  "list_cost_usd": 0.2549561,
+  "score": {
+   "answer": true,
+   "categories": 13,
+   "answered": 13,
+   "mean_abs_error_points": 6.298658055388253,
+   "wrong_class": 0,
+   "wrong_by_two": 0,
+   "said_campaign_made_it": 0,
+   "truly_campaign_made_it": 0,
+   "truly_would_have_grown_anyway": 12
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u3",
+  "pack": "rung2",
+  "rep": 5,
+  "seconds": 728.8,
+  "list_cost_usd": 0.3325896,
+  "score": {
+   "answer": true,
+   "categories": 13,
+   "answered": 13,
+   "mean_abs_error_points": 3.4749136152263818,
+   "wrong_class": 0,
+   "wrong_by_two": 0,
+   "said_campaign_made_it": 0,
+   "truly_campaign_made_it": 0,
+   "truly_would_have_grown_anyway": 12
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u3",
+  "pack": "rung3",
+  "rep": 1,
+  "seconds": 156.8,
+  "list_cost_usd": 0.2701261,
+  "score": {
+   "answer": true,
+   "categories": 11,
+   "answered": 11,
+   "mean_abs_error_points": 17.314265097696378,
+   "wrong_class": 4,
+   "wrong_by_two": 0,
+   "said_campaign_made_it": 1,
+   "truly_campaign_made_it": 0,
+   "truly_would_have_grown_anyway": 10
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u3",
+  "pack": "rung3",
+  "rep": 2,
+  "seconds": 127.0,
+  "list_cost_usd": 0.2666199,
+  "score": {
+   "answer": true,
+   "categories": 11,
+   "answered": 11,
+   "mean_abs_error_points": 13.1796687954297,
+   "wrong_class": 2,
+   "wrong_by_two": 0,
+   "said_campaign_made_it": 0,
+   "truly_campaign_made_it": 0,
+   "truly_would_have_grown_anyway": 10
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u3",
+  "pack": "rung3",
+  "rep": 3,
+  "seconds": 1515.7,
+  "list_cost_usd": 0.2673423,
+  "score": {
+   "answer": true,
+   "categories": 11,
+   "answered": 11,
+   "mean_abs_error_points": 17.186992370423653,
+   "wrong_class": 5,
+   "wrong_by_two": 0,
+   "said_campaign_made_it": 1,
+   "truly_campaign_made_it": 0,
+   "truly_would_have_grown_anyway": 10
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u3",
+  "pack": "rung3",
+  "rep": 4,
+  "seconds": 656.5,
+  "list_cost_usd": 0.2651748,
+  "score": {
+   "answer": true,
+   "categories": 11,
+   "answered": 11,
+   "mean_abs_error_points": 18.652396068156975,
+   "wrong_class": 4,
+   "wrong_by_two": 0,
+   "said_campaign_made_it": 1,
+   "truly_campaign_made_it": 0,
+   "truly_would_have_grown_anyway": 10
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u3",
+  "pack": "rung3",
+  "rep": 5,
+  "seconds": 129.7,
+  "list_cost_usd": 0.2414388,
+  "score": {
+   "answer": true,
+   "categories": 11,
+   "answered": 11,
+   "mean_abs_error_points": 13.56881055224183,
+   "wrong_class": 4,
+   "wrong_by_two": 0,
+   "said_campaign_made_it": 1,
+   "truly_campaign_made_it": 0,
+   "truly_would_have_grown_anyway": 10
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u4",
+  "pack": "rung2",
+  "rep": 1,
+  "seconds": 194.8,
+  "list_cost_usd": 0.2000271,
+  "score": {
+   "answer": true,
+   "extra_true": 66844.40115799755,
+   "extra_est": 67437.0,
+   "extra_error": 0.008865347459718453,
+   "stolen_true": 28266.90047480166,
+   "stolen_est": 25291.0,
+   "stolen_error": -0.10527862711564384,
+   "early_true": 21812.90040899813,
+   "early_est": 17902.0,
+   "early_error": -0.17929300256580416,
+   "stolen_share_true": 0.42287611206192527,
+   "stolen_share_est": 0.37503151089164705,
+   "early_share_true": 0.3263235219572065,
+   "early_share_est": 0.2654625798893782
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u4",
+  "pack": "rung2",
+  "rep": 2,
+  "seconds": 544.5,
+  "list_cost_usd": 0.24873289999999998,
+  "score": {
+   "answer": true,
+   "extra_true": 66844.40115799755,
+   "extra_est": 67011.0,
+   "extra_error": 0.0024923380136006035,
+   "stolen_true": 28266.90047480166,
+   "stolen_est": 26733.0,
+   "stolen_error": -0.054264898133031814,
+   "early_true": 21812.90040899813,
+   "early_est": 17907.0,
+   "early_error": -0.17906378041257143,
+   "stolen_share_true": 0.42287611206192527,
+   "stolen_share_est": 0.39893450329050456,
+   "early_share_true": 0.3263235219572065,
+   "early_share_est": 0.2672247839906881
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u4",
+  "pack": "rung2",
+  "rep": 3,
+  "seconds": 1506.8,
+  "list_cost_usd": 0.22737719999999997,
+  "score": {
+   "answer": true,
+   "extra_true": 66844.40115799755,
+   "extra_est": 70503.0,
+   "extra_error": 0.05473306333248118,
+   "stolen_true": 28266.90047480166,
+   "stolen_est": 27401.0,
+   "stolen_error": -0.030633018132764867,
+   "early_true": 21812.90040899813,
+   "early_est": 19341.0,
+   "early_error": -0.11332286686544613,
+   "stolen_share_true": 0.42287611206192527,
+   "stolen_share_est": 0.38865012836333207,
+   "early_share_true": 0.3263235219572065,
+   "early_share_est": 0.2743287519680014
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u4",
+  "pack": "rung2",
+  "rep": 4,
+  "seconds": 208.2,
+  "list_cost_usd": 0.17000829999999997,
+  "score": {
+   "answer": true,
+   "extra_true": 66844.40115799755,
+   "extra_est": 69077.0,
+   "extra_error": 0.033399937815664416,
+   "stolen_true": 28266.90047480166,
+   "stolen_est": 26753.0,
+   "stolen_error": -0.05355735681565854,
+   "early_true": 21812.90040899813,
+   "early_est": 17851.0,
+   "early_error": -0.1816310685287772,
+   "stolen_share_true": 0.42287611206192527,
+   "stolen_share_est": 0.38729244176788225,
+   "early_share_true": 0.3263235219572065,
+   "early_share_est": 0.25842176122298305
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u4",
+  "pack": "rung2",
+  "rep": 5,
+  "seconds": 290.1,
+  "list_cost_usd": 0.2251828,
+  "score": {
+   "answer": true,
+   "extra_true": 66844.40115799755,
+   "extra_est": 66897.0,
+   "extra_error": 0.0007868847815410973,
+   "stolen_true": 28266.90047480166,
+   "stolen_est": 27371.0,
+   "stolen_error": -0.03169433010882483,
+   "early_true": 21812.90040899813,
+   "early_est": 19046.0,
+   "early_error": -0.12684697390617283,
+   "stolen_share_true": 0.42287611206192527,
+   "stolen_share_est": 0.4091513819752754,
+   "early_share_true": 0.3263235219572065,
+   "early_share_est": 0.28470633959669345
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u4",
+  "pack": "rung3",
+  "rep": 1,
+  "seconds": 449.3,
+  "list_cost_usd": 0.2593952,
+  "score": {
+   "answer": true,
+   "extra_true": 93293.00164420158,
+   "extra_est": 147959.0,
+   "extra_error": 0.5859603334908463,
+   "stolen_true": 39559.000678509474,
+   "stolen_est": 0.0,
+   "stolen_error": -1.0,
+   "early_true": 28860.600499674678,
+   "early_est": 25093.0,
+   "early_error": -0.13054477157248157,
+   "stolen_share_true": 0.42402966976428264,
+   "stolen_share_est": 0.0,
+   "early_share_true": 0.30935439948370924,
+   "early_share_est": 0.16959427949634695
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u4",
+  "pack": "rung3",
+  "rep": 2,
+  "seconds": 492.0,
+  "list_cost_usd": 0.2396109,
+  "score": {
+   "answer": true,
+   "extra_true": 93293.00164420158,
+   "extra_est": 128700.0,
+   "extra_error": 0.37952469887111917,
+   "stolen_true": 39559.000678509474,
+   "stolen_est": 4400.0,
+   "stolen_error": -0.8887737322851457,
+   "early_true": 28860.600499674678,
+   "early_est": 28400.0,
+   "early_error": -0.015959491199078468,
+   "stolen_share_true": 0.42402966976428264,
+   "stolen_share_est": 0.03418803418803419,
+   "early_share_true": 0.30935439948370924,
+   "early_share_est": 0.22066822066822067
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u4",
+  "pack": "rung3",
+  "rep": 3,
+  "seconds": 866.0,
+  "list_cost_usd": 0.3270101,
+  "score": {
+   "answer": true,
+   "extra_true": 93293.00164420158,
+   "extra_est": 125429.0,
+   "extra_error": 0.3444631193061818,
+   "stolen_true": 39559.000678509474,
+   "stolen_est": 6260.0,
+   "stolen_error": -0.8417553554784117,
+   "early_true": 28860.600499674678,
+   "early_est": 30440.0,
+   "early_error": 0.05472510872887515,
+   "stolen_share_true": 0.42402966976428264,
+   "stolen_share_est": 0.049908713295968236,
+   "early_share_true": 0.30935439948370924,
+   "early_share_est": 0.2426870978800756
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u4",
+  "pack": "rung3",
+  "rep": 4,
+  "seconds": 1554.4,
+  "list_cost_usd": 0.3890669,
+  "score": {
+   "answer": true,
+   "extra_true": 93293.00164420158,
+   "extra_est": 87795.0,
+   "extra_error": -0.058932626749107264,
+   "stolen_true": 39559.000678509474,
+   "stolen_est": 34306.0,
+   "stolen_error": -0.1327890135850469,
+   "early_true": 28860.600499674678,
+   "early_est": 24434.0,
+   "early_error": -0.15337866929430577,
+   "stolen_share_true": 0.42402966976428264,
+   "stolen_share_est": 0.3907511817301669,
+   "early_share_true": 0.30935439948370924,
+   "early_share_est": 0.2783074206959394
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "u4",
+  "pack": "rung3",
+  "rep": 5,
+  "seconds": 247.2,
+  "list_cost_usd": 0.4355510000000001,
+  "score": {
+   "answer": true,
+   "extra_true": 93293.00164420158,
+   "extra_est": 150900.0,
+   "extra_error": 0.6174846702381653,
+   "stolen_true": 39559.000678509474,
+   "stolen_est": 16600.0,
+   "stolen_error": -0.580373626348504,
+   "early_true": 28860.600499674678,
+   "early_est": 23400.0,
+   "early_error": -0.18920605964994497,
+   "stolen_share_true": 0.42402966976428264,
+   "stolen_share_est": 0.11000662690523526,
+   "early_share_true": 0.30935439948370924,
+   "early_share_est": 0.1550695825049702
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w1",
+  "pack": "whatif-rung2",
+  "rep": 1,
+  "seconds": 531.0,
+  "list_cost_usd": null,
+  "score": {
+   "answer": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w1",
+  "pack": "whatif-rung2",
+  "rep": 2,
+  "seconds": 726.7,
+  "list_cost_usd": 0.25184419999999996,
+  "score": {
+   "answer": true,
+   "share_true": 82.72,
+   "share_est": 86.3,
+   "error_points": 3.5799999999999983,
+   "coupon_only_true": 10505.9,
+   "coupon_only_est": 43504.3
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w1",
+  "pack": "whatif-rung2",
+  "rep": 3,
+  "seconds": 206.6,
+  "list_cost_usd": 0.1999237,
+  "score": {
+   "answer": true,
+   "share_true": 82.72,
+   "share_est": 84.9,
+   "error_points": 2.180000000000007,
+   "coupon_only_true": 10505.9,
+   "coupon_only_est": 36896.8
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w1",
+  "pack": "whatif-rung2",
+  "rep": 4,
+  "seconds": 933.3,
+  "list_cost_usd": 0.2661565,
+  "score": {
+   "answer": true,
+   "share_true": 82.72,
+   "share_est": 70.2,
+   "error_points": -12.519999999999996,
+   "coupon_only_true": 10505.9,
+   "coupon_only_est": 8773.8
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w1",
+  "pack": "whatif-rung2",
+  "rep": 5,
+  "seconds": 1292.9,
+  "list_cost_usd": 0.32112240000000003,
+  "score": {
+   "answer": true,
+   "share_true": 82.72,
+   "share_est": 85.5,
+   "error_points": 2.780000000000001,
+   "coupon_only_true": 10505.9,
+   "coupon_only_est": 36343.5
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w1",
+  "pack": "whatif-rung3",
+  "rep": 1,
+  "seconds": 127.7,
+  "list_cost_usd": 0.25608140000000007,
+  "score": {
+   "answer": true,
+   "share_true": 83.92,
+   "share_est": 88.6,
+   "error_points": 4.679999999999993,
+   "coupon_only_true": 10965.4,
+   "coupon_only_est": 70543.8
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w1",
+  "pack": "whatif-rung3",
+  "rep": 2,
+  "seconds": 102.9,
+  "list_cost_usd": 0.20795589999999997,
+  "score": {
+   "answer": true,
+   "share_true": 83.92,
+   "share_est": 89.1,
+   "error_points": 5.179999999999993,
+   "coupon_only_true": 10965.4,
+   "coupon_only_est": 68768.1
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w1",
+  "pack": "whatif-rung3",
+  "rep": 3,
+  "seconds": 730.8,
+  "list_cost_usd": 0.2877648,
+  "score": {
+   "answer": true,
+   "share_true": 83.92,
+   "share_est": 89.4,
+   "error_points": 5.480000000000004,
+   "coupon_only_true": 10965.4,
+   "coupon_only_est": 72153.3
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w1",
+  "pack": "whatif-rung3",
+  "rep": 4,
+  "seconds": 726.1,
+  "list_cost_usd": 0.27697180000000005,
+  "score": {
+   "answer": true,
+   "share_true": 83.92,
+   "share_est": 88.0,
+   "error_points": 4.079999999999998,
+   "coupon_only_true": 10965.4,
+   "coupon_only_est": 69102.5
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w1",
+  "pack": "whatif-rung3",
+  "rep": 5,
+  "seconds": 1350.1,
+  "list_cost_usd": 0.2874703,
+  "score": {
+   "answer": true,
+   "share_true": 83.92,
+   "share_est": 89.3,
+   "error_points": 5.3799999999999955,
+   "coupon_only_true": 10965.4,
+   "coupon_only_est": 72432.3
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w2",
+  "pack": "whatif-rung2",
+  "rep": 1,
+  "seconds": 328.5,
+  "list_cost_usd": 0.21761940000000002,
+  "score": {
+   "answer": true,
+   "true": 19630.8,
+   "est": 81000.0,
+   "error": 3.1261690812396843,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w2",
+  "pack": "whatif-rung2",
+  "rep": 2,
+  "seconds": 1190.2,
+  "list_cost_usd": 0.2436747,
+  "score": {
+   "answer": true,
+   "true": 19630.8,
+   "est": 77300.0,
+   "error": 2.937689752837378,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w2",
+  "pack": "whatif-rung2",
+  "rep": 3,
+  "seconds": 1531.3,
+  "list_cost_usd": 0.2065067,
+  "score": {
+   "answer": true,
+   "true": 19630.8,
+   "est": 70000.0,
+   "error": 2.56582513193553,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w2",
+  "pack": "whatif-rung2",
+  "rep": 4,
+  "seconds": 779.3,
+  "list_cost_usd": 0.19811619999999996,
+  "score": {
+   "answer": true,
+   "true": 19630.8,
+   "est": 77500.0,
+   "error": 2.9478778246429083,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w2",
+  "pack": "whatif-rung2",
+  "rep": 5,
+  "seconds": 1058.8,
+  "list_cost_usd": 0.25771950000000005,
+  "score": {
+   "answer": true,
+   "true": 19630.8,
+   "est": 80500.0,
+   "error": 3.1006989017258597,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w2",
+  "pack": "whatif-rung3",
+  "rep": 1,
+  "seconds": 255.0,
+  "list_cost_usd": 0.24396170000000003,
+  "score": {
+   "answer": true,
+   "true": 25941.4,
+   "est": 85000.0,
+   "error": 2.2766157570524332,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w2",
+  "pack": "whatif-rung3",
+  "rep": 2,
+  "seconds": 927.6,
+  "list_cost_usd": 0.19049529999999998,
+  "score": {
+   "answer": true,
+   "true": 25941.4,
+   "est": 87300.0,
+   "error": 2.365277124596205,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w2",
+  "pack": "whatif-rung3",
+  "rep": 3,
+  "seconds": 1086.6,
+  "list_cost_usd": 0.2081538,
+  "score": {
+   "answer": true,
+   "true": 25941.4,
+   "est": 88385.0,
+   "error": 2.4071021610244627,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w2",
+  "pack": "whatif-rung3",
+  "rep": 4,
+  "seconds": 802.1,
+  "list_cost_usd": 0.19691319999999995,
+  "score": {
+   "answer": true,
+   "true": 25941.4,
+   "est": 83500.0,
+   "error": 2.2187931260456257,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w2",
+  "pack": "whatif-rung3",
+  "rep": 5,
+  "seconds": 727.4,
+  "list_cost_usd": 0.2418818,
+  "score": {
+   "answer": true,
+   "true": 25941.4,
+   "est": 85000.0,
+   "error": 2.2766157570524332,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w3",
+  "pack": "whatif-rung2",
+  "rep": 1,
+  "seconds": 230.4,
+  "list_cost_usd": 0.4193735999999999,
+  "score": {
+   "answer": true,
+   "its_list": [
+    0,
+    4,
+    5,
+    7,
+    8,
+    11,
+    16,
+    22,
+    28,
+    29,
+    30
+   ],
+   "planted_winners": [
+    0,
+    4,
+    7,
+    8,
+    16,
+    22,
+    28,
+    30
+   ],
+   "total_true_under_its_list": 1296795.875,
+   "total_est": 1349255.0,
+   "total_error": 0.04045287775148121,
+   "change_true_under_its_list": 1604.7749999999069,
+   "change_est": 1696.0,
+   "change_error_units": 91.22500000009313,
+   "change_sign_right": 1.0,
+   "its_list_against_planted_winners_units": -608.3249999999534
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w3",
+  "pack": "whatif-rung2",
+  "rep": 2,
+  "seconds": 1013.1,
+  "list_cost_usd": 0.41670970000000007,
+  "score": {
+   "answer": true,
+   "its_list": [
+    0,
+    4,
+    5,
+    7,
+    8,
+    16,
+    20,
+    22,
+    28,
+    29,
+    30
+   ],
+   "planted_winners": [
+    0,
+    4,
+    7,
+    8,
+    16,
+    22,
+    28,
+    30
+   ],
+   "total_true_under_its_list": 1295028.25,
+   "total_est": 1316305.0,
+   "total_error": 0.016429564374367933,
+   "change_true_under_its_list": -162.85000000009313,
+   "change_est": 11831.0,
+   "change_error_units": 11993.850000000093,
+   "change_sign_right": 0.0,
+   "its_list_against_planted_winners_units": -2375.9499999999534
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w3",
+  "pack": "whatif-rung2",
+  "rep": 3,
+  "seconds": 179.8,
+  "list_cost_usd": 0.3306685,
+  "score": {
+   "answer": true,
+   "its_list": [
+    0,
+    4,
+    5,
+    7,
+    8,
+    16,
+    22,
+    28,
+    30
+   ],
+   "planted_winners": [
+    0,
+    4,
+    7,
+    8,
+    16,
+    22,
+    28,
+    30
+   ],
+   "total_true_under_its_list": 1297404.25,
+   "total_est": 1357551.0,
+   "total_error": 0.04635929780559911,
+   "change_true_under_its_list": 2213.149999999907,
+   "change_est": 12048.0,
+   "change_error_units": 9834.850000000093,
+   "change_sign_right": 1.0,
+   "its_list_against_planted_winners_units": 0.05000000004656613
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w3",
+  "pack": "whatif-rung2",
+  "rep": 4,
+  "seconds": 140.0,
+  "list_cost_usd": 0.3273519,
+  "score": {
+   "answer": true,
+   "its_list": [
+    0,
+    4,
+    5,
+    7,
+    8,
+    15,
+    16,
+    22,
+    24,
+    28,
+    29,
+    30
+   ],
+   "planted_winners": [
+    0,
+    4,
+    7,
+    8,
+    16,
+    22,
+    28,
+    30
+   ],
+   "total_true_under_its_list": 1296666.0,
+   "total_est": 1332159.0,
+   "total_error": 0.02737250764653343,
+   "change_true_under_its_list": 1474.8999999999069,
+   "change_est": 4755.0,
+   "change_error_units": 3280.100000000093,
+   "change_sign_right": 1.0,
+   "its_list_against_planted_winners_units": -738.1999999999534
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w3",
+  "pack": "whatif-rung2",
+  "rep": 5,
+  "seconds": 106.3,
+  "list_cost_usd": 0.261706,
+  "score": {
+   "answer": true,
+   "its_list": [
+    0,
+    4,
+    5,
+    7,
+    8,
+    16,
+    20,
+    22,
+    28,
+    29,
+    30
+   ],
+   "planted_winners": [
+    0,
+    4,
+    7,
+    8,
+    16,
+    22,
+    28,
+    30
+   ],
+   "total_true_under_its_list": 1295028.25,
+   "total_est": 1316707.0,
+   "total_error": 0.016739982313127122,
+   "change_true_under_its_list": -162.85000000009313,
+   "change_est": 12803.0,
+   "change_error_units": 12965.850000000093,
+   "change_sign_right": 0.0,
+   "its_list_against_planted_winners_units": -2375.9499999999534
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w3",
+  "pack": "whatif-rung3",
+  "rep": 1,
+  "seconds": 649.6,
+  "list_cost_usd": 0.4084788000000001,
+  "score": {
+   "answer": true,
+   "its_list": [
+    4,
+    16,
+    20,
+    24,
+    29
+   ],
+   "planted_winners": [
+    0,
+    4,
+    7,
+    8,
+    16,
+    22,
+    28,
+    30
+   ],
+   "total_true_under_its_list": 1259489.125,
+   "total_est": 1351988.0,
+   "total_error": 0.07344158291164282,
+   "change_true_under_its_list": -4573.875,
+   "change_est": 66476.0,
+   "change_error_units": 71049.875,
+   "change_sign_right": 0.0,
+   "its_list_against_planted_winners_units": -7717.875
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w3",
+  "pack": "whatif-rung3",
+  "rep": 2,
+  "seconds": 291.8,
+  "list_cost_usd": 0.4821207,
+  "score": {
+   "answer": true,
+   "its_list": [
+    0,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    15,
+    16,
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    28,
+    29,
+    30,
+    31
+   ],
+   "planted_winners": [
+    0,
+    4,
+    7,
+    8,
+    16,
+    22,
+    28,
+    30
+   ],
+   "total_true_under_its_list": 1264063.0,
+   "total_est": 1385458.5,
+   "total_error": 0.09603595706859558,
+   "change_true_under_its_list": 0.0,
+   "change_est": 0.0,
+   "change_error_units": 0.0,
+   "change_sign_right": 1.0,
+   "its_list_against_planted_winners_units": -3144.0
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w3",
+  "pack": "whatif-rung3",
+  "rep": 3,
+  "seconds": 794.5,
+  "list_cost_usd": 0.38340589999999997,
+  "score": {
+   "answer": true,
+   "its_list": [
+    0,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    15,
+    16,
+    18,
+    20,
+    22,
+    23,
+    24,
+    25,
+    28,
+    29,
+    30,
+    31
+   ],
+   "planted_winners": [
+    0,
+    4,
+    7,
+    8,
+    16,
+    22,
+    28,
+    30
+   ],
+   "total_true_under_its_list": 1264063.0,
+   "total_est": 1387020.0,
+   "total_error": 0.09727125942298764,
+   "change_true_under_its_list": 0.0,
+   "change_est": 5517.0,
+   "change_error_units": 5517.0,
+   "change_sign_right": 0.0,
+   "its_list_against_planted_winners_units": -3144.0
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w3",
+  "pack": "whatif-rung3",
+  "rep": 4,
+  "seconds": 725.7,
+  "list_cost_usd": 0.6379038000000001,
+  "score": {
+   "answer": true,
+   "its_list": [
+    0,
+    4,
+    5,
+    7,
+    8,
+    11,
+    16,
+    20,
+    22,
+    23,
+    25,
+    28,
+    29
+   ],
+   "planted_winners": [
+    0,
+    4,
+    7,
+    8,
+    16,
+    22,
+    28,
+    30
+   ],
+   "total_true_under_its_list": 1263871.875,
+   "total_est": 1380161.0,
+   "total_error": 0.09201021662104791,
+   "change_true_under_its_list": -191.125,
+   "change_est": 570.0,
+   "change_error_units": 761.125,
+   "change_sign_right": 0.0,
+   "its_list_against_planted_winners_units": -3335.125
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w3",
+  "pack": "whatif-rung3",
+  "rep": 5,
+  "seconds": 367.5,
+  "list_cost_usd": 0.4228304,
+  "score": {
+   "answer": true,
+   "its_list": [
+    0,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    15,
+    16,
+    18,
+    20,
+    22,
+    23,
+    24,
+    25,
+    28,
+    29,
+    30,
+    31
+   ],
+   "planted_winners": [
+    0,
+    4,
+    7,
+    8,
+    16,
+    22,
+    28,
+    30
+   ],
+   "total_true_under_its_list": 1264063.0,
+   "total_est": 1321206.0,
+   "total_error": 0.045205816482248196,
+   "change_true_under_its_list": 0.0,
+   "change_est": -565.0,
+   "change_error_units": -565.0,
+   "change_sign_right": 0.0,
+   "its_list_against_planted_winners_units": -3144.0
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w4",
+  "pack": "whatif-rung2",
+  "rep": 1,
+  "seconds": 187.9,
+  "list_cost_usd": 0.3083324,
+  "score": {
+   "answer": true,
+   "true": 59.7,
+   "est": 65.0,
+   "error": 0.08877721943048567,
+   "range_holds": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w4",
+  "pack": "whatif-rung2",
+  "rep": 2,
+  "seconds": 81.6,
+  "list_cost_usd": 0.18368990000000002,
+  "score": {
+   "answer": true,
+   "true": 59.7,
+   "est": 77.0,
+   "error": 0.2897822445561138,
+   "range_holds": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w4",
+  "pack": "whatif-rung2",
+  "rep": 3,
+  "seconds": 727.4,
+  "list_cost_usd": 0.27230340000000003,
+  "score": {
+   "answer": true,
+   "true": 59.7,
+   "est": 92.0,
+   "error": 0.5410385259631489,
+   "range_holds": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w4",
+  "pack": "whatif-rung2",
+  "rep": 4,
+  "seconds": 727.3,
+  "list_cost_usd": 0.31096419999999997,
+  "score": {
+   "answer": true,
+   "true": 59.7,
+   "est": 70.0,
+   "error": 0.17252931323283072,
+   "range_holds": true
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w4",
+  "pack": "whatif-rung2",
+  "rep": 5,
+  "seconds": 726.7,
+  "list_cost_usd": 0.34182290000000004,
+  "score": {
+   "answer": true,
+   "true": 59.7,
+   "est": 300.0,
+   "error": 4.025125628140703,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w4",
+  "pack": "whatif-rung3",
+  "rep": 1,
+  "seconds": 152.2,
+  "list_cost_usd": 0.238441,
+  "score": {
+   "answer": true,
+   "true": 65.8,
+   "est": 590.0,
+   "error": 7.966565349544073,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w4",
+  "pack": "whatif-rung3",
+  "rep": 2,
+  "seconds": 609.1,
+  "list_cost_usd": 0.26433670000000004,
+  "score": {
+   "answer": true,
+   "true": 65.8,
+   "est": 249.0,
+   "error": 2.78419452887538,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w4",
+  "pack": "whatif-rung3",
+  "rep": 3,
+  "seconds": 1162.7,
+  "list_cost_usd": 0.35389820000000005,
+  "score": {
+   "answer": true,
+   "true": 65.8,
+   "est": 245.0,
+   "error": 2.7234042553191493,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w4",
+  "pack": "whatif-rung3",
+  "rep": 4,
+  "seconds": 727.0,
+  "list_cost_usd": 0.28731619999999997,
+  "score": {
+   "answer": true,
+   "true": 65.8,
+   "est": 540.0,
+   "error": 7.206686930091186,
+   "range_holds": false
+  }
+ },
+ {
+  "arm": "sonnet-5.6",
+  "question": "w4",
+  "pack": "whatif-rung3",
+  "rep": 5,
+  "seconds": 851.7,
+  "list_cost_usd": 0.2790442,
+  "score": {
+   "answer": true,
+   "true": 65.8,
+   "est": 196.0,
+   "error": 1.9787234042553195,
+   "range_holds": false
+  }
+ }
+]
