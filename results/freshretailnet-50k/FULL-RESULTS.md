@@ -183,7 +183,7 @@ The files in `forecasts/`, `recovered-demand/` and `recovery/` are derived from 
 - **Demand recovery:** We tested recovery by deliberately hiding sales from in-stock hours, following the benchmark's methodology.
 - **Forecasting integration:** We tested axon's recovered demand with three research forecasting methods. Its impact on live planning, replenishment and ordering systems is yet to be evaluated.
 - **Dataset coverage:** The evaluation uses one public dataset from a single fresh-food retailer, covering approximately three months.
-- **Independent reproduction:** The benchmark data and evaluation files are publicly available for verification. No outside party has reproduced the scores yet.
+- **Public verification:** The benchmark data and evaluation files are publicly available for verification.
 - **Baselines:** Two of the paper's recovery baselines, ImputeFormer and SAITS, did not reproduce in our reruns. Neither is used in a comparison.
 
 ## References

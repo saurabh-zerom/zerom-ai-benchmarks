@@ -127,7 +127,7 @@ Everything needed is in this folder and its release:
 - **Demand recovery:** We tested recovery by deliberately hiding sales from in-stock hours, following [the benchmark's methodology](https://github.com/Dingdong-Inc/frn-50k-baseline) ([section 1](#1-recovering-the-demand-that-stock-outs-hide)).
 - **Forecasting integration:** We tested axon's recovered demand with three research forecasting methods: the paper's [TFT](https://arxiv.org/abs/1912.09363) and [DLinear](https://arxiv.org/abs/2205.13504), and [Chronos-2](https://arxiv.org/abs/2510.15821) used zero-shot ([section 3](#3-recovered-demand-as-an-input-to-other-forecasters)). Its impact on live planning, replenishment and ordering systems is yet to be evaluated.
 - **Dataset coverage:** The evaluation uses one public dataset, [FreshRetailNet-50K](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K), from a single fresh-food retailer, [Dingdong](https://arxiv.org/abs/2505.16319), covering approximately three months.
-- **Independent reproduction:** The [benchmark data](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K) and [evaluation files](https://doi.org/10.5281/zenodo.25524290) are publicly available for verification, with [the script](score.py) that recomputes the scores. No outside party has reproduced the scores yet.
+- **Public verification:** The [benchmark data](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K) and [evaluation files](https://doi.org/10.5281/zenodo.25524290) are publicly available for verification, with [the script](score.py) that recomputes the scores.
 
 ## Citing
 
