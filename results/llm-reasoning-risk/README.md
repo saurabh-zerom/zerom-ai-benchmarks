@@ -27,7 +27,7 @@ Questions on the real data with simulated stock-outs added, so that the lost dem
 
 | Question | axon | Sonnet 5.6 | Consistency & Speed |
 |---|---|---|---|
-| **Q1.** "How many units did we lose to stock-outs?" Error per store, product and day | **36.6%** (low-volume products 52.6%) | 40.3% to 49.2% over 10 runs (low-volume 60.5% to 69.1%) | axon: 0% repeat variance, 36s ($0). Sonnet: 394.5k to 438.4k chain-total swing, 16 min median |
+| **Q1.** "How many units did we lose to stock-outs?" Error per store, product and day | **36.6%** (low-volume products 52.6%). Total missed sales: **within 9.1%** of actual (121,000 units against 133,000, on the days with a known answer) | 40.3% to 49.2% over 10 runs (low-volume 60.5% to 69.1%). Total missed sales: **overstated by 9.0% to 21.3%** (144,000 to 161,000 units; median run 16.6%) | axon: 0% repeat variance, 36s ($0). Sonnet: 394.5k to 438.4k chain-total swing, 16 min median |
 | **Q2.** "Which products have truly lost demand and should be cut?" 400 products with a known answer | 3 wrongly cut, 3 missed | 3 wrongly cut, 3 missed, in all 10 runs | axon: 0 flips, one fixed list. Sonnet: 10 products flipped across runs; advised cutting 29 in one run and 75 in another (24 to 128 on a sales export without stock columns) |
 | **Q3.** "Forecast next week's demand." Error per store, product and day | **30.0%** (stock-out-aware forecast) | 28.4% to 31.2% over 5 runs | axon: one fixed forecast. Sonnet: 224.8k to 247.4k swing in the forecast total (true 234.8k), 12 to 42 min |
 
